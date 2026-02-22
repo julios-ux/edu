@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+
+<html lang="pt-BR"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>EduImpacto - Fila de Evidências</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#17cf26",
+                        "background-light": "#f6f8f6",
+                        "background-dark": "#112112",
+                    },
+                    fontFamily: {
+                        "display": ["Manrope"]
+                    },
+                    borderRadius: { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" },
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Manrope', sans-serif;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .active-nav {
+            background-color: rgba(23, 207, 38, 0.1);
+            border-left: 4px solid #17cf26;
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 min-h-screen">
+<div class="flex h-screen overflow-hidden">
+<!-- Sidebar Navigation -->
+<aside class="w-64 bg-white dark:bg-slate-900 border-r border-slate-200 dark:border-slate-800 flex flex-col shrink-0">
+<div class="p-6 flex items-center gap-3">
+<div class="bg-primary size-10 rounded-lg flex items-center justify-center text-white">
+<span class="material-symbols-outlined">eco</span>
+</div>
+<div>
+<h1 class="font-bold text-lg leading-tight">EduImpacto</h1>
+<p class="text-xs text-primary font-medium">Consultoria Especializada</p>
+</div>
+</div>
+<nav class="flex-1 px-4 py-4 space-y-1">
+<a class="flex items-center gap-3 px-3 py-2 text-slate-600 dark:text-slate-400 hover:bg-slate-50 dark:hover:bg-slate-800 rounded-lg transition-colors" href="dashboard_do_consultor_eduimpacto_.html">
+<span class="material-symbols-outlined">dashboard</span>
+<span class="text-sm font-medium">Dashboard</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 active-nav text-slate-900 dark:text-white rounded-lg transition-colors" href="fila_de_evidências_detalhada_.html">
+<span class="material-symbols-outlined">description</span>
+<span class="text-sm font-medium">Fila de Evidências</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 text-slate-600 dark:text-slate-400 hover:bg-slate-50 dark:hover:bg-slate-800 rounded-lg transition-colors" href="gestão_de_clientes_pmes_.html">
+<span class="material-symbols-outlined">groups</span>
+<span class="text-sm font-medium">Clientes PMEs</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 text-slate-600 dark:text-slate-400 hover:bg-slate-50 dark:hover:bg-slate-800 rounded-lg transition-colors" href="#">
+<span class="material-symbols-outlined">bar_chart</span>
+<span class="text-sm font-medium">Relatórios ESG</span>
+</a>
+<div class="pt-4 pb-2">
+<p class="px-3 text-[10px] uppercase tracking-wider font-bold text-slate-400">Preferências</p>
+</div>
+<a class="flex items-center gap-3 px-3 py-2 text-slate-600 dark:text-slate-400 hover:bg-slate-50 dark:hover:bg-slate-800 rounded-lg transition-colors" href="#">
+<span class="material-symbols-outlined">settings</span>
+<span class="text-sm font-medium">Configurações</span>
+</a>
+</nav>
+<div class="p-4 border-t border-slate-200 dark:border-slate-800">
+<button class="w-full bg-primary hover:bg-opacity-90 text-slate-900 font-bold py-2.5 px-4 rounded-lg flex items-center justify-center gap-2 transition-all">
+<span class="material-symbols-outlined text-sm">add</span>
+<span class="text-sm">Nova Mensagem</span>
+</button>
+<div class="mt-4 flex items-center gap-3 px-3 py-2 text-slate-600 dark:text-slate-400 cursor-pointer hover:text-red-500 transition-colors">
+<span class="material-symbols-outlined">logout</span>
+<span class="text-sm font-medium">Sair da conta</span>
+</div>
+</div>
+</aside>
+<!-- Main Content -->
+<main class="flex-1 flex flex-col overflow-hidden">
+<!-- Header -->
+<header class="h-16 bg-white dark:bg-slate-900 border-b border-slate-200 dark:border-slate-800 flex items-center justify-between px-8 shrink-0">
+<div class="flex items-center gap-4">
+<h2 class="text-xl font-bold">Fila de Evidências</h2>
+<span class="bg-primary/10 text-primary text-xs font-bold px-2.5 py-1 rounded-full border border-primary/20">24 pendentes</span>
+</div>
+<div class="flex items-center gap-4">
+<button class="p-2 text-slate-500 hover:bg-slate-100 dark:hover:bg-slate-800 rounded-full transition-colors relative">
+<span class="material-symbols-outlined">notifications</span>
+<span class="absolute top-2 right-2 size-2 bg-red-500 rounded-full border-2 border-white dark:border-slate-900"></span>
+</button>
+<div class="flex items-center gap-3 pl-4 border-l border-slate-200 dark:border-slate-800">
+<div class="text-right">
+<p class="text-sm font-bold leading-none">Carlos Mendes</p>
+<p class="text-xs text-slate-500">Consultor Sênior</p>
+</div>
+<div class="size-9 rounded-full bg-slate-200 dark:bg-slate-800 overflow-hidden">
+<img alt="Foto de perfil do consultor" data-alt="Profile photo of a professional consultant" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAtEYacbSa1Ct-855tw5JQjY2IJP9pAPPwqD0V--U8c3ltZ4cs25qtsij72ZWbCkssTa_rRTEPe0CRBx1g7A52dFBvUG8aYgWQoFnWbhsHW4uvheC-70KokzddXBIWcBknsq-yeXdLsMKtcDieJlFOeoBv6TRljBT7d7KV7HMZMbFMS4EYsebtj71vlE_0hxE4dsHuaHDh35JbzZXqBzYqjSMAefUZFow7tJLJWJvYey78c6RQ59zTlVU-QwgZOVtkDXy1-h7LR6hzX"/>
+</div>
+</div>
+</div>
+</header>
+<!-- Dashboard Content -->
+<div class="flex-1 overflow-y-auto p-8 space-y-6">
+<!-- Filters Section -->
+<div class="bg-white dark:bg-slate-900 p-4 rounded-xl border border-slate-200 dark:border-slate-800 shadow-sm">
+<div class="grid grid-cols-1 md:grid-cols-4 lg:grid-cols-5 gap-4">
+<div class="space-y-1">
+<label class="text-xs font-bold text-slate-500 uppercase px-1">Cliente</label>
+<div class="relative">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-slate-400 text-lg">search</span>
+<input class="w-full pl-10 pr-4 py-2 bg-slate-50 dark:bg-slate-800 border-slate-200 dark:border-slate-700 rounded-lg text-sm focus:ring-primary focus:border-primary transition-all" placeholder="Nome da PME..." type="text"/>
+</div>
+</div>
+<div class="space-y-1">
+<label class="text-xs font-bold text-slate-500 uppercase px-1">Pilar ESG</label>
+<select class="w-full px-3 py-2 bg-slate-50 dark:bg-slate-800 border-slate-200 dark:border-slate-700 rounded-lg text-sm focus:ring-primary focus:border-primary">
+<option>Todos os pilares</option>
+<option>Ambiental</option>
+<option>Social</option>
+<option>Governança</option>
+</select>
+</div>
+<div class="space-y-1">
+<label class="text-xs font-bold text-slate-500 uppercase px-1">Status</label>
+<select class="w-full px-3 py-2 bg-slate-50 dark:bg-slate-800 border-slate-200 dark:border-slate-700 rounded-lg text-sm focus:ring-primary focus:border-primary">
+<option>Qualquer status</option>
+<option>Pendente</option>
+<option>Em Análise</option>
+<option>Aprovado</option>
+<option>Ajuste Necessário</option>
+</select>
+</div>
+<div class="space-y-1">
+<label class="text-xs font-bold text-slate-500 uppercase px-1">Período</label>
+<div class="relative">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-slate-400 text-lg">calendar_today</span>
+<input class="w-full pl-10 pr-4 py-2 bg-slate-50 dark:bg-slate-800 border-slate-200 dark:border-slate-700 rounded-lg text-sm focus:ring-primary focus:border-primary" placeholder="Últimos 30 dias" type="text"/>
+</div>
+</div>
+<div class="flex items-end">
+<button class="w-full h-[38px] bg-slate-100 dark:bg-slate-800 hover:bg-slate-200 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-300 font-bold py-2 rounded-lg flex items-center justify-center gap-2 transition-all">
+<span class="material-symbols-outlined text-sm">filter_list</span>
+<span class="text-sm">Mais Filtros</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Evidence Table -->
+<div class="bg-white dark:bg-slate-900 rounded-xl border border-slate-200 dark:border-slate-800 shadow-sm overflow-hidden">
+<div class="overflow-x-auto">
+<table class="w-full text-left border-collapse">
+<thead>
+<tr class="bg-slate-50 dark:bg-slate-800/50 border-b border-slate-200 dark:border-slate-800">
+<th class="px-6 py-4 text-xs font-bold text-slate-500 uppercase">PME (Cliente)</th>
+<th class="px-6 py-4 text-xs font-bold text-slate-500 uppercase">Título da Evidência</th>
+<th class="px-6 py-4 text-xs font-bold text-slate-500 uppercase text-center">Pilar ESG</th>
+<th class="px-6 py-4 text-xs font-bold text-slate-500 uppercase">Data de Submissão</th>
+<th class="px-6 py-4 text-xs font-bold text-slate-500 uppercase">Status</th>
+<th class="px-6 py-4 text-xs font-bold text-slate-500 uppercase text-right">Ações</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-slate-100 dark:divide-slate-800">
+<!-- Row 1 -->
+<tr class="hover:bg-slate-50 dark:hover:bg-slate-800/30 transition-colors group">
+<td class="px-6 py-4">
+<div class="flex items-center gap-3">
+<div class="size-8 rounded bg-primary/20 flex items-center justify-center text-primary font-bold text-xs">AS</div>
+<span class="text-sm font-semibold">AgroTech Solutions</span>
+</div>
+</td>
+<td class="px-6 py-4 text-sm">Código de Conduta e Ética</td>
+<td class="px-6 py-4">
+<div class="flex justify-center">
+<span class="flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-blue-50 dark:bg-blue-900/30 text-blue-600 dark:text-blue-400 text-xs font-bold border border-blue-100 dark:border-blue-800">
+<span class="material-symbols-outlined text-sm">account_balance</span>
+                                                Governança
+                                            </span>
+</div>
+</td>
+<td class="px-6 py-4 text-sm text-slate-500">12 Out 2023</td>
+<td class="px-6 py-4">
+<span class="px-2.5 py-1 rounded-full bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-400 text-[10px] uppercase tracking-wider font-bold">Pendente</span>
+</td>
+<td class="px-6 py-4">
+<div class="flex items-center justify-end gap-2">
+<button class="p-2 text-slate-400 hover:text-primary transition-colors" title="Visualização Rápida">
+<span class="material-symbols-outlined">visibility</span>
+</button>
+<a href="visão_do_mentor_validação_.html" class="bg-primary/10 hover:bg-primary text-primary hover:text-slate-900 text-xs font-bold px-4 py-1.5 rounded-lg transition-all text-center">
+                                                Analisar
+                                            </a>
+</div>
+</td>
+</tr>
+<!-- Row 2 -->
+<tr class="hover:bg-slate-50 dark:hover:bg-slate-800/30 transition-colors">
+<td class="px-6 py-4">
+<div class="flex items-center gap-3">
+<div class="size-8 rounded bg-orange-100 flex items-center justify-center text-orange-600 font-bold text-xs">MM</div>
+<span class="text-sm font-semibold">Indústria MetalMax</span>
+</div>
+</td>
+<td class="px-6 py-4 text-sm">Relatório de Resíduos 2023</td>
+<td class="px-6 py-4">
+<div class="flex justify-center">
+<span class="flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-green-50 dark:bg-green-900/30 text-green-600 dark:text-green-400 text-xs font-bold border border-green-100 dark:border-green-800">
+<span class="material-symbols-outlined text-sm">eco</span>
+                                                Ambiental
+                                            </span>
+</div>
+</td>
+<td class="px-6 py-4 text-sm text-slate-500">11 Out 2023</td>
+<td class="px-6 py-4">
+<span class="px-2.5 py-1 rounded-full bg-amber-50 dark:bg-amber-900/30 text-amber-600 dark:text-amber-400 text-[10px] uppercase tracking-wider font-bold">Em Análise</span>
+</td>
+<td class="px-6 py-4">
+<div class="flex items-center justify-end gap-2">
+<button class="p-2 text-slate-400 hover:text-primary transition-colors">
+<span class="material-symbols-outlined">visibility</span>
+</button>
+<a href="visão_do_mentor_validação_.html" class="bg-primary text-slate-900 text-xs font-bold px-4 py-1.5 rounded-lg shadow-sm hover:brightness-105 transition-all text-center">
+                                                Continuar
+                                            </a>
+</div>
+</td>
+</tr>
+<!-- Row 3 -->
+<tr class="hover:bg-slate-50 dark:hover:bg-slate-800/30 transition-colors">
+<td class="px-6 py-4">
+<div class="flex items-center gap-3">
+<div class="size-8 rounded bg-pink-100 flex items-center justify-center text-pink-600 font-bold text-xs">ES</div>
+<span class="text-sm font-semibold">EcoModa Sustentável</span>
+</div>
+</td>
+<td class="px-6 py-4 text-sm">Política de Diversidade</td>
+<td class="px-6 py-4">
+<div class="flex justify-center">
+<span class="flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-purple-50 dark:bg-purple-900/30 text-purple-600 dark:text-purple-400 text-xs font-bold border border-purple-100 dark:border-purple-800">
+<span class="material-symbols-outlined text-sm">diversity_3</span>
+                                                Social
+                                            </span>
+</div>
+</td>
+<td class="px-6 py-4 text-sm text-slate-500">10 Out 2023</td>
+<td class="px-6 py-4">
+<span class="px-2.5 py-1 rounded-full bg-red-50 dark:bg-red-900/30 text-red-600 dark:text-red-400 text-[10px] uppercase tracking-wider font-bold">Ajuste Necessário</span>
+</td>
+<td class="px-6 py-4">
+<div class="flex items-center justify-end gap-2">
+<button class="p-2 text-slate-400 hover:text-primary transition-colors">
+<span class="material-symbols-outlined">visibility</span>
+</button>
+<button class="bg-slate-100 dark:bg-slate-800 hover:bg-slate-200 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200 text-xs font-bold px-4 py-1.5 rounded-lg transition-all">
+                                                Ver Notas
+                                            </button>
+</div>
+</td>
+</tr>
+<!-- Row 4 -->
+<tr class="hover:bg-slate-50 dark:hover:bg-slate-800/30 transition-colors">
+<td class="px-6 py-4">
+<div class="flex items-center gap-3">
+<div class="size-8 rounded bg-blue-100 flex items-center justify-center text-blue-600 font-bold text-xs">LV</div>
+<span class="text-sm font-semibold">Logística Verde</span>
+</div>
+</td>
+<td class="px-6 py-4 text-sm">Inventário Emissões Escopo 1</td>
+<td class="px-6 py-4">
+<div class="flex justify-center">
+<span class="flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-green-50 dark:bg-green-900/30 text-green-600 dark:text-green-400 text-xs font-bold border border-green-100 dark:border-green-800">
+<span class="material-symbols-outlined text-sm">eco</span>
+                                                Ambiental
+                                            </span>
+</div>
+</td>
+<td class="px-6 py-4 text-sm text-slate-500">09 Out 2023</td>
+<td class="px-6 py-4">
+<span class="px-2.5 py-1 rounded-full bg-primary/20 text-primary text-[10px] uppercase tracking-wider font-bold">Aprovado</span>
+</td>
+<td class="px-6 py-4">
+<div class="flex items-center justify-end gap-2">
+<button class="p-2 text-slate-400 hover:text-primary transition-colors">
+<span class="material-symbols-outlined">visibility</span>
+</button>
+<button class="bg-slate-100 dark:bg-slate-800 hover:bg-slate-200 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200 text-xs font-bold px-4 py-1.5 rounded-lg transition-all">
+                                                Visualizar
+                                            </button>
+</div>
+</td>
+</tr>
+<!-- Row 5 -->
+<tr class="hover:bg-slate-50 dark:hover:bg-slate-800/30 transition-colors">
+<td class="px-6 py-4">
+<div class="flex items-center gap-3">
+<div class="size-8 rounded bg-slate-100 flex items-center justify-center text-slate-600 font-bold text-xs">SP</div>
+<span class="text-sm font-semibold">Serviços Prime</span>
+</div>
+</td>
+<td class="px-6 py-4 text-sm">Manual do Colaborador</td>
+<td class="px-6 py-4">
+<div class="flex justify-center">
+<span class="flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-blue-50 dark:bg-blue-900/30 text-blue-600 dark:text-blue-400 text-xs font-bold border border-blue-100 dark:border-blue-800">
+<span class="material-symbols-outlined text-sm">account_balance</span>
+                                                Governança
+                                            </span>
+</div>
+</td>
+<td class="px-6 py-4 text-sm text-slate-500">08 Out 2023</td>
+<td class="px-6 py-4">
+<span class="px-2.5 py-1 rounded-full bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-400 text-[10px] uppercase tracking-wider font-bold">Pendente</span>
+</td>
+<td class="px-6 py-4">
+<div class="flex items-center justify-end gap-2">
+<button class="p-2 text-slate-400 hover:text-primary transition-colors">
+<span class="material-symbols-outlined">visibility</span>
+</button>
+<a href="visão_do_mentor_validação_.html" class="bg-primary/10 hover:bg-primary text-primary hover:text-slate-900 text-xs font-bold px-4 py-1.5 rounded-lg transition-all text-center">
+                                                Analisar
+                                            </a>
+</div>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+<!-- Pagination -->
+<div class="px-6 py-4 bg-slate-50 dark:bg-slate-800/30 border-t border-slate-100 dark:border-slate-800 flex items-center justify-between">
+<p class="text-sm text-slate-500">Mostrando <span class="font-bold text-slate-700 dark:text-slate-200">1-5</span> de <span class="font-bold text-slate-700 dark:text-slate-200">24</span> evidências</p>
+<div class="flex items-center gap-1">
+<button class="p-2 text-slate-400 hover:bg-white dark:hover:bg-slate-700 rounded transition-colors disabled:opacity-30" disabled="">
+<span class="material-symbols-outlined">chevron_left</span>
+</button>
+<button class="size-8 flex items-center justify-center rounded bg-primary text-slate-900 font-bold text-sm">1</button>
+<button class="size-8 flex items-center justify-center rounded hover:bg-white dark:hover:bg-slate-700 text-slate-500 font-medium text-sm transition-colors">2</button>
+<button class="size-8 flex items-center justify-center rounded hover:bg-white dark:hover:bg-slate-700 text-slate-500 font-medium text-sm transition-colors">3</button>
+<span class="px-1 text-slate-400">...</span>
+<button class="size-8 flex items-center justify-center rounded hover:bg-white dark:hover:bg-slate-700 text-slate-500 font-medium text-sm transition-colors">5</button>
+<button class="p-2 text-slate-400 hover:bg-white dark:hover:bg-slate-700 rounded transition-colors">
+<span class="material-symbols-outlined">chevron_right</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Footer Stats -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+<div class="bg-white dark:bg-slate-900 p-6 rounded-xl border border-slate-200 dark:border-slate-800 shadow-sm flex items-center gap-4">
+<div class="size-12 rounded-full bg-primary/10 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined">check_circle</span>
+</div>
+<div>
+<p class="text-sm text-slate-500 font-medium">Aprovações este mês</p>
+<h3 class="text-2xl font-bold">158</h3>
+</div>
+</div>
+<div class="bg-white dark:bg-slate-900 p-6 rounded-xl border border-slate-200 dark:border-slate-800 shadow-sm flex items-center gap-4">
+<div class="size-12 rounded-full bg-amber-100 flex items-center justify-center text-amber-600">
+<span class="material-symbols-outlined">timer</span>
+</div>
+<div>
+<p class="text-sm text-slate-500 font-medium">Tempo Médio de Resposta</p>
+<h3 class="text-2xl font-bold">2.4 dias</h3>
+</div>
+</div>
+<div class="bg-white dark:bg-slate-900 p-6 rounded-xl border border-slate-200 dark:border-slate-800 shadow-sm flex items-center gap-4">
+<div class="size-12 rounded-full bg-blue-100 flex items-center justify-center text-blue-600">
+<span class="material-symbols-outlined">trending_up</span>
+</div>
+<div>
+<p class="text-sm text-slate-500 font-medium">Taxa de Conformidade</p>
+<h3 class="text-2xl font-bold">89%</h3>
+</div>
+</div>
+</div>
+</div>
+</main>
+</div>
+</body></html>

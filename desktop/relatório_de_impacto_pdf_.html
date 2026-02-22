@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+
+<html class="light" lang="pt-BR"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Relatório de Impacto ESG - EduImpacto</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#17cf26",
+                        "background-light": "#f6f8f6",
+                        "background-dark": "#112112",
+                    },
+                    fontFamily: {
+                        "display": ["Manrope", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Manrope', sans-serif;
+        }
+        .paper-shadow {
+            box-shadow: 0 4px 20px -2px rgba(0, 0, 0, 0.05);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 min-h-screen flex flex-col">
+<!-- Top Navigation Bar -->
+<nav class="flex items-center bg-white dark:bg-background-dark/50 border-b border-primary/10 p-4 sticky top-0 z-50 backdrop-blur-md">
+<button class="text-slate-900 dark:text-slate-100 p-2">
+<span class="material-symbols-outlined">arrow_back</span>
+</button>
+<h1 class="flex-1 text-center text-lg font-bold tracking-tight">Relatório de Impacto</h1>
+<button class="text-slate-900 dark:text-slate-100 p-2">
+<span class="material-symbols-outlined">more_vert</span>
+</button>
+</nav>
+<!-- Document Content Area -->
+<main class="flex-1 p-4 pb-32">
+<div class="max-w-md mx-auto bg-white dark:bg-slate-900/50 rounded-xl paper-shadow overflow-hidden border border-primary/5">
+<!-- Document Header -->
+<header class="p-6 text-center border-b border-primary/5 bg-primary/5">
+<h2 class="text-2xl font-800 text-slate-900 dark:text-white leading-tight">Relatório de Impacto Mensal</h2>
+<div class="mt-2 flex flex-col items-center gap-1">
+<span class="text-primary font-semibold text-sm">Março 2026</span>
+<span class="text-slate-500 dark:text-slate-400 text-xs uppercase tracking-widest font-bold">Café Sustentável Ltda.</span>
+</div>
+</header>
+<div class="p-6 space-y-8">
+<!-- Impact Score Comparison Card -->
+<section>
+<h3 class="text-sm font-bold text-slate-400 uppercase tracking-wider mb-4">Evolução do Impact Score</h3>
+<div class="flex items-center justify-between bg-primary/5 rounded-xl p-6 border border-primary/10">
+<div class="text-center">
+<p class="text-xs font-medium text-slate-500 mb-1">Início</p>
+<p class="text-3xl font-800 text-slate-400">42</p>
+</div>
+<div class="flex flex-col items-center">
+<span class="material-symbols-outlined text-primary text-3xl">trending_up</span>
+<span class="text-[10px] font-bold text-primary mt-1">+61.9%</span>
+</div>
+<div class="text-center">
+<p class="text-xs font-medium text-slate-500 mb-1">Atual</p>
+<p class="text-5xl font-800 text-primary">68</p>
+</div>
+</div>
+</section>
+<!-- ESG Maturity Spider Chart -->
+<section>
+<h3 class="text-sm font-bold text-slate-400 uppercase tracking-wider mb-4">Maturidade ESG</h3>
+<div class="relative w-full aspect-square max-w-[240px] mx-auto flex items-center justify-center">
+<!-- Simulated Radar Chart using SVG -->
+<svg class="w-full h-full" viewbox="0 0 200 200">
+<!-- Background Web -->
+<polygon class="text-slate-200 dark:text-slate-700" fill="none" points="100,20 170,140 30,140" stroke="currentColor" stroke-width="1"></polygon>
+<polygon class="text-slate-200 dark:text-slate-700" fill="none" points="100,60 135,120 65,120" stroke="currentColor" stroke-width="1"></polygon>
+<!-- Axes -->
+<line class="text-slate-200 dark:text-slate-700" stroke="currentColor" stroke-width="1" x1="100" x2="100" y1="100" y2="20"></line>
+<line class="text-slate-200 dark:text-slate-700" stroke="currentColor" stroke-width="1" x1="100" x2="170" y1="100" y2="140"></line>
+<line class="text-slate-200 dark:text-slate-700" stroke="currentColor" stroke-width="1" x1="100" x2="30" y1="100" y2="140"></line>
+<!-- Data Polygon -->
+<polygon fill="rgba(23, 207, 38, 0.2)" points="100,45 155,125 50,135" stroke="#17cf26" stroke-linejoin="round" stroke-width="3"></polygon>
+<!-- Points -->
+<circle cx="100" cy="45" fill="#17cf26" r="4"></circle>
+<circle cx="155" cy="125" fill="#17cf26" r="4"></circle>
+<circle cx="50" cy="135" fill="#17cf26" r="4"></circle>
+</svg>
+<!-- Labels -->
+<div class="absolute top-0 left-1/2 -translate-x-1/2 -mt-2 text-[10px] font-bold text-slate-600 dark:text-slate-300">ENVIRONMENTAL</div>
+<div class="absolute bottom-4 right-0 text-[10px] font-bold text-slate-600 dark:text-slate-300">SOCIAL</div>
+<div class="absolute bottom-4 left-0 text-[10px] font-bold text-slate-600 dark:text-slate-300">GOVERNANCE</div>
+</div>
+</section>
+<!-- Key Achievements -->
+<section>
+<h3 class="text-sm font-bold text-slate-400 uppercase tracking-wider mb-4">Principais Conquistas</h3>
+<ul class="space-y-3">
+<li class="flex items-start gap-3 p-3 bg-primary/5 rounded-lg border-l-4 border-primary">
+<span class="material-symbols-outlined text-primary font-bold">check_circle</span>
+<div>
+<p class="text-sm font-bold text-slate-800 dark:text-slate-100">Código de Ética Implementado</p>
+<p class="text-xs text-slate-500">100% dos colaboradores treinados.</p>
+</div>
+</li>
+<li class="flex items-start gap-3 p-3 bg-primary/5 rounded-lg border-l-4 border-primary">
+<span class="material-symbols-outlined text-primary font-bold">check_circle</span>
+<div>
+<p class="text-sm font-bold text-slate-800 dark:text-slate-100">Redução de 15% em resíduos</p>
+<p class="text-xs text-slate-500">Otimização do processo de torrefação.</p>
+</div>
+</li>
+</ul>
+</section>
+<!-- Next Goals -->
+<section>
+<h3 class="text-sm font-bold text-slate-400 uppercase tracking-wider mb-4">Próximas Metas (Abril)</h3>
+<div class="space-y-3">
+<div class="flex items-center gap-3 p-3 border border-slate-100 dark:border-slate-800 rounded-lg">
+<span class="material-symbols-outlined text-slate-300">radio_button_unchecked</span>
+<p class="text-sm font-medium text-slate-600 dark:text-slate-400">Inventário de Carbono Escopo 1</p>
+</div>
+<div class="flex items-center gap-3 p-3 border border-slate-100 dark:border-slate-800 rounded-lg">
+<span class="material-symbols-outlined text-slate-300">radio_button_unchecked</span>
+<p class="text-sm font-medium text-slate-600 dark:text-slate-400">Programa de Diversidade Local</p>
+</div>
+</div>
+</section>
+</div>
+<!-- Report Footer Note -->
+<footer class="p-6 bg-slate-50 dark:bg-slate-800/50 text-center">
+<p class="text-[10px] text-slate-400 uppercase tracking-tighter">Gerado automaticamente por EduImpacto ESG Engine v4.2</p>
+</footer>
+</div>
+</main>
+<!-- Bottom Action Bar (Sticky) -->
+<div class="fixed bottom-0 left-0 right-0 bg-white/80 dark:bg-background-dark/80 backdrop-blur-xl border-t border-primary/10 p-4 pb-8 flex gap-3">
+<button class="flex-1 bg-primary hover:bg-primary/90 text-white font-bold py-4 rounded-xl flex items-center justify-center gap-2 transition-colors">
+<span class="material-symbols-outlined">picture_as_pdf</span>
+            Baixar PDF
+        </button>
+<button class="flex-1 border-2 border-primary text-primary font-bold py-4 rounded-xl flex items-center justify-center gap-2 hover:bg-primary/5 transition-colors">
+<span class="material-symbols-outlined">share</span>
+            Compartilhar
+        </button>
+</div>
+<!-- Background Decoration -->
+<div class="fixed top-0 left-0 w-full h-full -z-10 opacity-20 pointer-events-none">
+<div class="absolute top-1/4 -right-20 w-64 h-64 bg-primary rounded-full blur-[100px]"></div>
+<div class="absolute bottom-1/4 -left-20 w-64 h-64 bg-primary rounded-full blur-[100px]"></div>
+</div>
+</body></html>

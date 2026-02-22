@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Consultant Activity Log - EduImpacto</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#17cf26",
+                        "background-light": "#f6f8f6",
+                        "background-dark": "#112112",
+                    },
+                    fontFamily: {
+                        "display": ["Manrope"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .active-icon {
+            font-variation-settings: 'FILL' 1;
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-slate-100">
+<div class="flex h-screen overflow-hidden">
+<!-- Sidebar Navigation -->
+<aside class="w-64 border-r border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 flex flex-col">
+<div class="p-6 flex items-center gap-3">
+<div class="size-10 bg-primary rounded-lg flex items-center justify-center text-white">
+<span class="material-symbols-outlined">school</span>
+</div>
+<div>
+<h1 class="text-base font-bold leading-none">Consultant Portal</h1>
+<p class="text-primary text-xs font-medium">EduImpacto Pro</p>
+</div>
+</div>
+<nav class="flex-1 px-4 py-4 space-y-1">
+<a class="flex items-center gap-3 px-3 py-2 text-slate-600 dark:text-slate-400 hover:bg-slate-50 dark:hover:bg-slate-800 rounded-lg transition-colors" href="#">
+<span class="material-symbols-outlined">dashboard</span>
+<span class="text-sm font-medium">Dashboard</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 text-slate-600 dark:text-slate-400 hover:bg-slate-50 dark:hover:bg-slate-800 rounded-lg transition-colors" href="#">
+<span class="material-symbols-outlined">group</span>
+<span class="text-sm font-medium">Clients</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 text-slate-600 dark:text-slate-400 hover:bg-slate-50 dark:hover:bg-slate-800 rounded-lg transition-colors" href="#">
+<span class="material-symbols-outlined">pie_chart</span>
+<span class="text-sm font-medium">Reports</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 bg-primary/10 text-primary rounded-lg transition-colors" href="#">
+<span class="material-symbols-outlined active-icon">list_alt</span>
+<span class="text-sm font-semibold">Activity Log</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 text-slate-600 dark:text-slate-400 hover:bg-slate-50 dark:hover:bg-slate-800 rounded-lg transition-colors" href="#">
+<span class="material-symbols-outlined">settings</span>
+<span class="text-sm font-medium">Settings</span>
+</a>
+</nav>
+<div class="p-4 border-t border-slate-200 dark:border-slate-800">
+<div class="flex items-center gap-3 p-2 bg-slate-50 dark:bg-slate-800 rounded-xl">
+<div class="size-8 rounded-full overflow-hidden bg-slate-200 dark:bg-slate-700">
+<img class="w-full h-full object-cover" data-alt="User profile avatar" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDjIWTV8jIAdU_nW6sSPpDVQDjk-VS12TTEgCcGPNMcRCUAgWc4zX9Rq72bGRO6QBUV0I58OkPOcQYqgyGu7kwAX1pAb5moFS751FIsjWn-h0_gYhmTsZa5-5psJ_sm1jcryRFivDaqK-V-R9l64acq4aXNwneVordcBkv2rB3oa1cQEC9TFq_2svQ2ZkEJ4ZK_MrmLlk-OmrfHIjf87g__1LbyzDeKyMYXPoXyxC8iMaNrouOLYOTiOV3wTkhIH4wRdH1r-aH76wqH"/>
+</div>
+<div class="flex-1 min-w-0">
+<p class="text-xs font-bold truncate">Alex Morgan</p>
+<p class="text-[10px] text-slate-500 truncate">Lead Consultant</p>
+</div>
+</div>
+</div>
+</aside>
+<!-- Main Content Area -->
+<main class="flex-1 flex flex-col min-w-0 overflow-hidden">
+<!-- Header section -->
+<header class="bg-white dark:bg-slate-900 border-b border-slate-200 dark:border-slate-800 px-8 py-6">
+<div class="flex flex-col md:flex-row md:items-center justify-between gap-4">
+<div>
+<h2 class="text-2xl font-black tracking-tight">Activity Log</h2>
+<p class="text-slate-500 dark:text-slate-400 text-sm">Track your recent actions and client interactions.</p>
+</div>
+<div class="flex items-center gap-3">
+<button class="flex items-center gap-2 px-4 py-2 bg-slate-100 dark:bg-slate-800 hover:bg-slate-200 dark:hover:bg-slate-700 rounded-lg text-sm font-bold transition-colors">
+<span class="material-symbols-outlined text-sm">download</span>
+                            Export CSV
+                        </button>
+<button class="flex items-center gap-2 px-4 py-2 bg-primary text-white hover:bg-primary/90 rounded-lg text-sm font-bold transition-colors">
+<span class="material-symbols-outlined text-sm">ios_share</span>
+                            Share Report
+                        </button>
+</div>
+</div>
+<!-- Filters Bar -->
+<div class="mt-8 flex flex-wrap items-center gap-3">
+<div class="relative flex-1 min-w-[240px]">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-slate-400 text-lg">search</span>
+<input class="w-full pl-10 pr-4 py-2 bg-slate-50 dark:bg-slate-800 border-slate-200 dark:border-slate-700 rounded-lg text-sm focus:ring-primary focus:border-primary transition-all" placeholder="Search activities, clients, or tags..." type="text"/>
+</div>
+<button class="flex items-center gap-2 px-3 py-2 bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-lg text-sm font-medium">
+<span class="material-symbols-outlined text-lg text-slate-400">calendar_today</span>
+<span>Oct 1 - Oct 31, 2023</span>
+<span class="material-symbols-outlined text-lg text-slate-400">expand_more</span>
+</button>
+<button class="flex items-center gap-2 px-3 py-2 bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-lg text-sm font-medium">
+<span class="material-symbols-outlined text-lg text-slate-400">filter_list</span>
+<span>Action Type</span>
+<span class="material-symbols-outlined text-lg text-slate-400">expand_more</span>
+</button>
+<button class="flex items-center gap-2 px-3 py-2 bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-lg text-sm font-medium">
+<span class="material-symbols-outlined text-lg text-slate-400">person</span>
+<span>All Clients</span>
+<span class="material-symbols-outlined text-lg text-slate-400">expand_more</span>
+</button>
+</div>
+</header>
+<!-- Activity List Section -->
+<div class="flex-1 overflow-y-auto p-8 bg-slate-50/50 dark:bg-background-dark/50">
+<div class="max-w-5xl mx-auto space-y-6">
+<!-- Date Group: Today -->
+<div class="space-y-4">
+<h3 class="text-xs font-bold uppercase tracking-widest text-slate-400 flex items-center gap-4">
+<span>Today</span>
+<div class="h-px flex-1 bg-slate-200 dark:bg-slate-800"></div>
+</h3>
+<!-- Log Card 1 -->
+<div class="group flex items-start gap-4 p-4 bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-xl hover:shadow-sm transition-all">
+<div class="size-10 shrink-0 rounded-full bg-primary/10 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined active-icon">check_circle</span>
+</div>
+<div class="flex-1 min-w-0">
+<div class="flex items-center justify-between mb-1">
+<p class="text-sm">Approved evidence: <span class="font-bold">Code of Ethics</span> for <span class="text-primary font-medium">AgroTech Solutions</span></p>
+<span class="text-xs text-slate-400 font-medium">2h ago</span>
+</div>
+<div class="flex items-center gap-4">
+<span class="px-2 py-0.5 bg-slate-100 dark:bg-slate-800 rounded text-[10px] font-bold text-slate-500 uppercase tracking-tight">EVIDENCE</span>
+<span class="text-[11px] text-slate-400 flex items-center gap-1">
+<span class="material-symbols-outlined text-xs">corporate_fare</span>
+                                        AgroTech Solutions
+                                    </span>
+</div>
+</div>
+</div>
+<!-- Log Card 2 -->
+<div class="group flex items-start gap-4 p-4 bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-xl hover:shadow-sm transition-all">
+<div class="size-10 shrink-0 rounded-full bg-blue-100 dark:bg-blue-900/30 flex items-center justify-center text-blue-600 dark:text-blue-400">
+<span class="material-symbols-outlined active-icon">mail</span>
+</div>
+<div class="flex-1 min-w-0">
+<div class="flex items-center justify-between mb-1">
+<p class="text-sm">Sent message to <span class="font-bold">John Doe</span> regarding sustainability goals</p>
+<span class="text-xs text-slate-400 font-medium">5h ago</span>
+</div>
+<div class="flex items-center gap-4">
+<span class="px-2 py-0.5 bg-slate-100 dark:bg-slate-800 rounded text-[10px] font-bold text-slate-500 uppercase tracking-tight">COMMUNICATION</span>
+<span class="text-[11px] text-slate-400 flex items-center gap-1">
+<span class="material-symbols-outlined text-xs">corporate_fare</span>
+                                        EcoSystems Ltd
+                                    </span>
+</div>
+</div>
+</div>
+</div>
+<!-- Date Group: Yesterday -->
+<div class="space-y-4 pt-4">
+<h3 class="text-xs font-bold uppercase tracking-widest text-slate-400 flex items-center gap-4">
+<span>Yesterday</span>
+<div class="h-px flex-1 bg-slate-200 dark:bg-slate-800"></div>
+</h3>
+<!-- Log Card 3 -->
+<div class="group flex items-start gap-4 p-4 bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-xl hover:shadow-sm transition-all">
+<div class="size-10 shrink-0 rounded-full bg-amber-100 dark:bg-amber-900/30 flex items-center justify-center text-amber-600 dark:text-amber-400">
+<span class="material-symbols-outlined active-icon">description</span>
+</div>
+<div class="flex-1 min-w-0">
+<div class="flex items-center justify-between mb-1">
+<p class="text-sm">Generated <span class="font-bold">Quarterly Impact Report</span> for Q3</p>
+<span class="text-xs text-slate-400 font-medium">Oct 29, 10:30 AM</span>
+</div>
+<div class="flex items-center gap-4">
+<span class="px-2 py-0.5 bg-slate-100 dark:bg-slate-800 rounded text-[10px] font-bold text-slate-500 uppercase tracking-tight">REPORTING</span>
+<span class="text-[11px] text-slate-400 flex items-center gap-1">
+<span class="material-symbols-outlined text-xs">corporate_fare</span>
+                                        AgroTech Solutions
+                                    </span>
+</div>
+</div>
+</div>
+<!-- Log Card 4 -->
+<div class="group flex items-start gap-4 p-4 bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-xl hover:shadow-sm transition-all">
+<div class="size-10 shrink-0 rounded-full bg-purple-100 dark:bg-purple-900/30 flex items-center justify-center text-purple-600 dark:text-purple-400">
+<span class="material-symbols-outlined active-icon">event_available</span>
+</div>
+<div class="flex-1 min-w-0">
+<div class="flex items-center justify-between mb-1">
+<p class="text-sm">Scheduled meeting: <span class="font-bold">Final Review Session</span></p>
+<span class="text-xs text-slate-400 font-medium">Oct 29, 09:15 AM</span>
+</div>
+<div class="flex items-center gap-4">
+<span class="px-2 py-0.5 bg-slate-100 dark:bg-slate-800 rounded text-[10px] font-bold text-slate-500 uppercase tracking-tight">CALENDAR</span>
+<span class="text-[11px] text-slate-400 flex items-center gap-1">
+<span class="material-symbols-outlined text-xs">corporate_fare</span>
+                                        EcoSystems Ltd
+                                    </span>
+</div>
+</div>
+</div>
+<!-- Log Card 5 -->
+<div class="group flex items-start gap-4 p-4 bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-xl hover:shadow-sm transition-all">
+<div class="size-10 shrink-0 rounded-full bg-red-100 dark:bg-red-900/30 flex items-center justify-center text-red-600 dark:text-red-400">
+<span class="material-symbols-outlined active-icon">cancel</span>
+</div>
+<div class="flex-1 min-w-0">
+<div class="flex items-center justify-between mb-1">
+<p class="text-sm">Rejected evidence: <span class="font-bold">Waste Management Policy</span> (Missing signature)</p>
+<span class="text-xs text-slate-400 font-medium">Oct 29, 08:45 AM</span>
+</div>
+<div class="flex items-center gap-4">
+<span class="px-2 py-0.5 bg-slate-100 dark:bg-slate-800 rounded text-[10px] font-bold text-slate-500 uppercase tracking-tight text-red-500">REJECTION</span>
+<span class="text-[11px] text-slate-400 flex items-center gap-1">
+<span class="material-symbols-outlined text-xs">corporate_fare</span>
+                                        GreenWave Corp
+                                    </span>
+</div>
+</div>
+</div>
+</div>
+<!-- Load More Pagination -->
+<div class="flex justify-center py-8">
+<button class="flex items-center gap-2 px-6 py-2.5 bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-full text-sm font-bold text-slate-600 dark:text-slate-300 hover:bg-slate-50 dark:hover:bg-slate-700 transition-all">
+                            Load historical activities
+                            <span class="material-symbols-outlined text-lg">expand_more</span>
+</button>
+</div>
+</div>
+</div>
+</main>
+</div>
+</body></html>

@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+
+<html lang="pt-BR"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>EduImpacto - Aprender</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#17cf26",
+                        "background-light": "#f6f8f6",
+                        "background-dark": "#112112",
+                    },
+                    fontFamily: {
+                        "display": ["Manrope", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Manrope', sans-serif;
+        }
+        .hide-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .hide-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 min-h-screen flex flex-col">
+<!-- Header -->
+<header class="sticky top-0 z-10 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-md px-4 py-4 flex items-center justify-between border-b border-primary/10">
+<h1 class="text-2xl font-bold tracking-tight text-slate-900 dark:text-slate-100">Aprender</h1>
+<a href="perfil_e_configurações_.html" class="size-10 rounded-full border-2 border-primary/20 p-0.5 overflow-hidden">
+<img alt="Foto de perfil do usuário" class="w-full h-full object-cover rounded-full" data-alt="User profile avatar close up photo" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCcLxmQGwMLND8V32IA_tQc8mQp0w17ItgVJCG5xpkzEOj393e9GHwsiOY3MKg5pPPelvpgbXh-5JUPlO1fqEs9QAr-qOv6XtW4ZrxLqtgE8i9UaedKNRCYf3NEltwrvh7wNDMP7kfgjULwz5ME6IxzWx7ApUJgmRKoswNRnz7q1t-KjWuRoH2ZCa9sf9pQoPpfsMW2h088zbi-qbG0KuCyU1Squwy87tjE3_2LtMHQGbcs3ougdPXMZQa0oeKMBCrDLmB7hdk7Fko8"/>
+</a>
+</header>
+<main class="flex-1 pb-24">
+<!-- Search Bar -->
+<div class="px-4 py-6">
+<div class="relative group">
+<span class="material-symbols-outlined absolute left-4 top-1/2 -translate-y-1/2 text-slate-400 group-focus-within:text-primary transition-colors">
+                    search
+                </span>
+<input class="w-full pl-12 pr-4 py-3.5 bg-white dark:bg-slate-800/50 border border-slate-200 dark:border-slate-700 rounded-xl focus:ring-2 focus:ring-primary focus:border-transparent outline-none transition-all placeholder:text-slate-400" placeholder="Buscar cursos ou modelos..." type="text"/>
+</div>
+</div>
+<!-- Section 1: Micro-learning -->
+<section class="mb-8">
+<div class="px-4 flex items-center justify-between mb-4">
+<h2 class="text-lg font-bold">Micro-learning</h2>
+<button class="text-primary text-sm font-semibold">Ver todos</button>
+</div>
+<div class="flex overflow-x-auto gap-4 px-4 pb-2 hide-scrollbar">
+<!-- Card 1 -->
+<a href="detalhes_do_vídeo_.html" class="min-w-[280px] group cursor-pointer">
+<div class="relative aspect-video rounded-xl overflow-hidden mb-3 bg-slate-200 dark:bg-slate-800">
+<img alt="Thumbnail video governança" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" data-alt="Modern office meeting discussing governance strategies" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAOCnPf9owrHhswkdUWufStzlVqCKVm4TgF3r4_tcwCVXr2WlLaidLlDkXMM6U9A2aizulfbY74RCvvMweMbM8doD4N2YAaWArZmzITqsXpvfzEiRamc6nXkByd47vYBvCdhLsmjb-kx0kqau-EXdYO4k5EkhAvlzX9F6BconARPCpVbD-umsL1DLioqEbfr3DmRqZQV8FrUQ-OvMJsGLaqze7C-VoKBGj779zaxJDlKKDMnfOJmaa5CsYZI0pfNiPAwD3M-cvskNU0"/>
+<div class="absolute inset-0 bg-black/30 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity">
+<div class="size-12 bg-primary rounded-full flex items-center justify-center shadow-lg">
+<span class="material-symbols-outlined text-white text-3xl">play_arrow</span>
+</div>
+</div>
+<div class="absolute bottom-2 right-2 bg-black/60 backdrop-blur-sm text-white text-[10px] font-bold px-2 py-1 rounded-md uppercase tracking-wider">
+                            4 min
+                        </div>
+</div>
+<h3 class="font-bold text-slate-900 dark:text-slate-100 leading-snug mb-1">O que é Governança na prática?</h3>
+<p class="text-sm text-slate-500 dark:text-slate-400">Módulo 1 • Princípios ESG</p>
+</a>
+<!-- Card 2 -->
+<a href="detalhes_do_vídeo_.html" class="min-w-[280px] group cursor-pointer">
+<div class="relative aspect-video rounded-xl overflow-hidden mb-3 bg-slate-200 dark:bg-slate-800">
+<img alt="Thumbnail video impacto social" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" data-alt="People collaborating on a community social project" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB6535biVINZPLjMamlVDzt6Wd9KWJhGmguXXoKckR-gTFnYeZY4GmAcpVHnupvJ2c47sZaSSZ4t27_Xzb8c1EQAhZA1yGCVwFfqoORkQO1rskIyNCTlvv0wCMLUn_4FzwXMFY4uf097zeRqx9-vooO6WzXlMAUNsciKqbgngbZKV0Z3QrkzY6Gt4MmA7GT2NAjoRT5Pr58vpG8tHwVSV8ywfcc8x2yzO76jpDFfjZ_8o4xLfIqhhON_RFUcDwG8cCagBRghdVpKn9O"/>
+<div class="absolute inset-0 bg-black/30 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity">
+<div class="size-12 bg-primary rounded-full flex items-center justify-center shadow-lg">
+<span class="material-symbols-outlined text-white text-3xl">play_arrow</span>
+</div>
+</div>
+<div class="absolute bottom-2 right-2 bg-black/60 backdrop-blur-sm text-white text-[10px] font-bold px-2 py-1 rounded-md uppercase tracking-wider">
+                            6 min
+                        </div>
+</div>
+<h3 class="font-bold text-slate-900 dark:text-slate-100 leading-snug mb-1">Impacto Social 101</h3>
+<p class="text-sm text-slate-500 dark:text-slate-400">Módulo 1 • Fundamentos</p>
+</a>
+<!-- Card 3 -->
+<a href="detalhes_do_vídeo_.html" class="min-w-[280px] group cursor-pointer">
+<div class="relative aspect-video rounded-xl overflow-hidden mb-3 bg-slate-200 dark:bg-slate-800">
+<img alt="Thumbnail video sustentabilidade" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" data-alt="Sustainable business office with many green plants" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDGOA6EMB043YFC52VFFwbpioQ2dutPoSWBESNS4r1IJLbcKlvr73-wHFGB74n772A_mte7KQiWG0dxR01y38L9VJq1wKCZpyERcFQNna9jhRa6fRUc4MJnWOY1GLRth-R-nUV1wMV54e7Py5EEsZYe-LitRUR2R-YDJiJB__wOJyxIfs9-mfdUz02A_msLQUYI3jeSlEu21yn0mJwYI7tJxxJtqw12Nr6Ez_9YO4A9cypjKhIHYbCvYGlZec06udN9nvzgVPtW_Lle"/>
+<div class="absolute inset-0 bg-black/30 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity">
+<div class="size-12 bg-primary rounded-full flex items-center justify-center shadow-lg">
+<span class="material-symbols-outlined text-white text-3xl">play_arrow</span>
+</div>
+</div>
+<div class="absolute bottom-2 right-2 bg-black/60 backdrop-blur-sm text-white text-[10px] font-bold px-2 py-1 rounded-md uppercase tracking-wider">
+                            5 min
+                        </div>
+</div>
+<h3 class="font-bold text-slate-900 dark:text-slate-100 leading-snug mb-1">Sustentabilidade Corporativa</h3>
+<p class="text-sm text-slate-500 dark:text-slate-400">Módulo 2 • Relatórios G4</p>
+</a>
+</div>
+</section>
+<!-- Section 2: Biblioteca de Modelos -->
+<section class="px-4">
+<div class="flex items-center justify-between mb-4">
+<h2 class="text-lg font-bold">Biblioteca de Modelos</h2>
+<span class="material-symbols-outlined text-slate-400">filter_list</span>
+</div>
+<div class="space-y-3">
+<!-- Item 1 -->
+<div class="flex items-center p-4 bg-white dark:bg-slate-800/40 border border-slate-100 dark:border-slate-700/50 rounded-xl hover:shadow-md transition-shadow">
+<div class="size-12 bg-red-100 dark:bg-red-900/30 text-red-600 dark:text-red-400 rounded-lg flex items-center justify-center mr-4">
+<span class="material-symbols-outlined">picture_as_pdf</span>
+</div>
+<div class="flex-1">
+<h4 class="font-semibold text-slate-900 dark:text-slate-100 text-sm">Modelo de Código de Ética</h4>
+<p class="text-xs text-slate-500 dark:text-slate-400">PDF • 1.2 MB</p>
+</div>
+<button class="size-10 rounded-full flex items-center justify-center text-primary hover:bg-primary/10 transition-colors">
+<span class="material-symbols-outlined">download</span>
+</button>
+</div>
+<!-- Item 2 -->
+<div class="flex items-center p-4 bg-white dark:bg-slate-800/40 border border-slate-100 dark:border-slate-700/50 rounded-xl hover:shadow-md transition-shadow">
+<div class="size-12 bg-green-100 dark:bg-green-900/30 text-green-600 dark:text-green-400 rounded-lg flex items-center justify-center mr-4">
+<span class="material-symbols-outlined">table_chart</span>
+</div>
+<div class="flex-1">
+<h4 class="font-semibold text-slate-900 dark:text-slate-100 text-sm">Planilha de Gastos Energéticos</h4>
+<p class="text-xs text-slate-500 dark:text-slate-400">XLSX • 850 KB</p>
+</div>
+<button class="size-10 rounded-full flex items-center justify-center text-primary hover:bg-primary/10 transition-colors">
+<span class="material-symbols-outlined">download</span>
+</button>
+</div>
+<!-- Item 3 -->
+<div class="flex items-center p-4 bg-white dark:bg-slate-800/40 border border-slate-100 dark:border-slate-700/50 rounded-xl hover:shadow-md transition-shadow">
+<div class="size-12 bg-blue-100 dark:bg-blue-900/30 text-blue-600 dark:text-blue-400 rounded-lg flex items-center justify-center mr-4">
+<span class="material-symbols-outlined">description</span>
+</div>
+<div class="flex-1">
+<h4 class="font-semibold text-slate-900 dark:text-slate-100 text-sm">Guia de Diversidade e Inclusão</h4>
+<p class="text-xs text-slate-500 dark:text-slate-400">DOCX • 2.4 MB</p>
+</div>
+<button class="size-10 rounded-full flex items-center justify-center text-primary hover:bg-primary/10 transition-colors">
+<span class="material-symbols-outlined">download</span>
+</button>
+</div>
+<!-- Item 4 -->
+<div class="flex items-center p-4 bg-white dark:bg-slate-800/40 border border-slate-100 dark:border-slate-700/50 rounded-xl hover:shadow-md transition-shadow">
+<div class="size-12 bg-orange-100 dark:bg-orange-900/30 text-orange-600 dark:text-orange-400 rounded-lg flex items-center justify-center mr-4">
+<span class="material-symbols-outlined">article</span>
+</div>
+<div class="flex-1">
+<h4 class="font-semibold text-slate-900 dark:text-slate-100 text-sm">Termo de Voluntariado Modelo</h4>
+<p class="text-xs text-slate-500 dark:text-slate-400">PDF • 450 KB</p>
+</div>
+<button class="size-10 rounded-full flex items-center justify-center text-primary hover:bg-primary/10 transition-colors">
+<span class="material-symbols-outlined">download</span>
+</button>
+</div>
+</div>
+</section>
+</main>
+<!-- Bottom Navigation -->
+<nav class="fixed bottom-0 left-0 right-0 bg-white/95 dark:bg-background-dark/95 backdrop-blur-xl border-t border-slate-200 dark:border-slate-800 px-6 py-3">
+<div class="max-w-md mx-auto flex justify-between items-center">
+<a class="flex flex-col items-center gap-1 text-slate-400 hover:text-primary transition-colors" href="index.html">
+<span class="material-symbols-outlined">home</span>
+<span class="text-[10px] font-bold uppercase tracking-wider">Início</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-primary" href="aba_aprender_.html">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1">school</span>
+<span class="text-[10px] font-bold uppercase tracking-wider">Aprender</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-slate-400 hover:text-primary transition-colors" href="notificações_e_alertas_.html">
+<span class="material-symbols-outlined">notifications</span>
+<span class="text-[10px] font-bold uppercase tracking-wider">Notificações</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-slate-400 hover:text-primary transition-colors" href="perfil_e_configurações_.html">
+<span class="material-symbols-outlined">person</span>
+<span class="text-[10px] font-bold uppercase tracking-wider">Perfil</span>
+</a>
+</div>
+</nav>
+</body></html>

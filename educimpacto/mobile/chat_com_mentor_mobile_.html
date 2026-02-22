@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+
+<html lang="pt-BR"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Chat com Mentor - EduImpacto</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#17cf26",
+                        "background-light": "#f6f8f6",
+                        "background-dark": "#112112",
+                    },
+                    fontFamily: {
+                        "display": ["Manrope", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Manrope', sans-serif;
+        }
+        .message-shadow {
+            box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display">
+<!-- Mobile Container Wrapper -->
+<div class="relative mx-auto flex h-screen max-w-md flex-col bg-white dark:bg-background-dark overflow-hidden shadow-2xl">
+<!-- Top Navigation Bar -->
+<header class="sticky top-0 z-10 border-b border-slate-100 bg-white/80 backdrop-blur-md dark:border-slate-800 dark:bg-background-dark/80">
+<div class="flex items-center justify-between p-4">
+<div class="flex items-center gap-3">
+<a href="index.html" class="flex size-10 items-center justify-center rounded-full hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors">
+<span class="material-symbols-outlined text-slate-900 dark:text-slate-100">arrow_back</span>
+</a>
+<div class="relative">
+<div class="size-11 rounded-full bg-slate-200 bg-cover bg-center ring-2 ring-primary/20" data-alt="Professional portrait of Sarah Jenkins mentor" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDOZm8CGN85E5IySRqyseM5nD9MUxPa4B3Ko2kdibvFm2oZOfK3fruLvzEgOqyiDQiqJHflblbPUSvR38tMIhm6Y5Gxnle-rhkDj3NiCrvaV9eav6j2tGNVP2dUYJiI0PXApiPDgs403a6Gnr_9RiTc6483pEPtfsau_zpHYSxS2-9lqO_C3VfHkrmRgRWBdC3y-QH6SJvkGEg1og9Bu0opzjuKd3UOwAHsOvHxkYKHY3p81N4NBSH6VGS5mRroyVLfhHFhCP51cu4S')">
+</div>
+<div class="absolute bottom-0 right-0 size-3 rounded-full border-2 border-white bg-primary dark:border-background-dark"></div>
+</div>
+<div>
+<h1 class="text-base font-bold leading-tight text-slate-900 dark:text-slate-100">Sarah Jenkins</h1>
+<div class="flex items-center gap-1">
+<span class="text-xs font-medium text-primary">Online</span>
+<span class="text-[10px] text-slate-400">• Mentor ESG</span>
+</div>
+</div>
+</div>
+<button class="flex size-10 items-center justify-center rounded-full hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors">
+<span class="material-symbols-outlined text-slate-600 dark:text-slate-400">more_vert</span>
+</button>
+</div>
+</header>
+<!-- Chat Feed -->
+<main class="flex-1 overflow-y-auto bg-slate-50 p-4 dark:bg-background-dark/50">
+<!-- Date Separator -->
+<div class="mb-6 flex justify-center">
+<span class="rounded-full bg-slate-200/50 px-3 py-1 text-[11px] font-semibold uppercase tracking-wider text-slate-500 dark:bg-slate-800 dark:text-slate-400">Hoje</span>
+</div>
+<!-- Mentor Message -->
+<div class="mb-6 flex items-end gap-2">
+<div class="size-8 shrink-0 rounded-full bg-cover bg-center" data-alt="Sarah Jenkins profile small icon" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCyX7sQiF6UCPFtcY5iRuBgTLg_NqDdjncsWmGeJLteZQs_YJjTIBxi44XcaExvbvPqTlR68JtDbSNNPxASyWchpKh68itdhVAQJiOh27Od72aUkVwVHjmwjDttBNSlt6BoniLk6Mlg6zQtNlhv80sAAYSAbadQY6BbEe3PvJDhpTrOH-OYX--Kmitk504-zU0aINWDT3znhPkkP5byBidDuZNEmyYlHDBBZGEw9L9_AFQ4XzbASOzDsemFumt1NbVODvHNZgGaK1ul')">
+</div>
+<div class="max-w-[80%]">
+<div class="message-shadow rounded-tr-xl rounded-tl-xl rounded-br-xl bg-white p-3 text-sm leading-relaxed text-slate-800 dark:bg-slate-800 dark:text-slate-100">
+                        Olá! Como está o progresso do seu relatório de sustentabilidade para este trimestre?
+                    </div>
+<span class="mt-1 ml-1 block text-[10px] text-slate-400">09:15</span>
+</div>
+</div>
+<!-- Client Message -->
+<div class="mb-6 flex flex-col items-end">
+<div class="max-w-[80%]">
+<div class="message-shadow rounded-tl-xl rounded-tr-xl rounded-bl-xl bg-primary p-3 text-sm leading-relaxed text-white">
+                        Oi Sarah, estamos finalizando os cálculos de pegada de carbono do escopo 2. Tivemos um pequeno atraso na coleta de dados das faturas de energia.
+                    </div>
+<div class="mt-1 flex items-center justify-end gap-1">
+<span class="text-[10px] text-slate-400">09:18</span>
+<span class="material-symbols-outlined text-primary text-[14px]">done_all</span>
+</div>
+</div>
+</div>
+<!-- Mentor Message with Attachment Request -->
+<div class="mb-6 flex items-end gap-2">
+<div class="size-8 shrink-0 rounded-full bg-cover bg-center" data-alt="Sarah Jenkins profile small icon" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuApDgPOzPY11Qnf--vWfjb5mkIkfEkMyLgYum4EAk5kh4CiAuacrppTrCA0IE7MNU9BpNmHEjY931Fj8yzItGAvhpGsuG5t4G_fw98T1NdYQIpvM4eMjOplaqCP3P7XoCcNE4LpKk4hLiauLlo4DuT0Qjw7S4NWtkfWSb7j_Bf9mm4UlnsiLdNTNoiJdGB-F_guyMV6yb40Tplx6pvCQdVucnP7Hih-_YYXaoSynsBSA9HhfN11mQumWDJMr8KYLo5RUJfrsJR8AHpR')">
+</div>
+<div class="max-w-[80%]">
+<div class="message-shadow rounded-tr-xl rounded-tl-xl rounded-br-xl bg-white p-3 text-sm leading-relaxed text-slate-800 dark:bg-slate-800 dark:text-slate-100">
+                        Entendido. Assim que tiver os dados, você poderia anexar a planilha de evidências aqui? Isso nos ajudará na próxima consultoria.
+                    </div>
+<span class="mt-1 ml-1 block text-[10px] text-slate-400">09:20</span>
+</div>
+</div>
+<!-- Client Evidence Attachment -->
+<div class="mb-6 flex flex-col items-end">
+<div class="max-w-[80%] space-y-2">
+<!-- File Preview Card -->
+<div class="flex items-center gap-3 rounded-xl border border-primary/20 bg-primary/5 p-3 dark:bg-primary/10">
+<div class="flex size-10 items-center justify-center rounded-lg bg-primary text-white">
+<span class="material-symbols-outlined">description</span>
+</div>
+<div class="flex-1 overflow-hidden">
+<p class="truncate text-xs font-semibold text-slate-900 dark:text-slate-100">Relatorio_Energia_V1.xlsx</p>
+<p class="text-[10px] text-slate-500 dark:text-slate-400">2.4 MB • Excel Document</p>
+</div>
+</div>
+<div class="message-shadow rounded-tl-xl rounded-tr-xl rounded-bl-xl bg-primary p-3 text-sm leading-relaxed text-white">
+                        Conseguimos! Segue o arquivo atualizado com os dados de Janeiro e Fevereiro.
+                    </div>
+<div class="mt-1 flex items-center justify-end gap-1">
+<span class="text-[10px] text-slate-400">10:45</span>
+<span class="material-symbols-outlined text-primary text-[14px]">done_all</span>
+</div>
+</div>
+</div>
+</main>
+<!-- Bottom Input Bar -->
+<footer class="border-t border-slate-100 bg-white p-4 dark:border-slate-800 dark:bg-background-dark">
+<div class="flex items-center gap-2">
+<button class="flex size-10 items-center justify-center rounded-full text-slate-500 hover:bg-slate-100 dark:text-slate-400 dark:hover:bg-slate-800 transition-all">
+<span class="material-symbols-outlined">attach_file</span>
+</button>
+<div class="relative flex-1">
+<input class="w-full rounded-full border-none bg-slate-100 px-5 py-3 text-sm focus:ring-2 focus:ring-primary/50 dark:bg-slate-800 dark:text-slate-100 dark:placeholder-slate-500 transition-all" placeholder="Escreva sua mensagem..." type="text"/>
+<button class="absolute right-2 top-1/2 -translate-y-1/2 text-slate-400 hover:text-primary transition-colors">
+<span class="material-symbols-outlined">sentiment_satisfied</span>
+</button>
+</div>
+<button class="flex size-10 items-center justify-center rounded-full bg-primary text-white shadow-lg shadow-primary/30 hover:scale-105 active:scale-95 transition-all">
+<span class="material-symbols-outlined">send</span>
+</button>
+</div>
+<!-- Bottom Indicator for iPhone-style screens -->
+<div class="mt-2 flex justify-center">
+<div class="h-1 w-1/3 rounded-full bg-slate-200 dark:bg-slate-800"></div>
+</div>
+</footer>
+</div>
+</body></html>

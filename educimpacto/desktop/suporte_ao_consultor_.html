@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>EduImpacto Support Center</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#17cf26",
+                        "background-light": "#f6f8f6",
+                        "background-dark": "#112112",
+                    },
+                    fontFamily: {
+                        "display": ["Manrope", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Manrope', sans-serif;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 font-display">
+<div class="flex min-h-screen">
+<!-- Sidebar -->
+<aside class="w-64 border-r border-slate-200 dark:border-slate-800 bg-white dark:bg-background-dark flex flex-col fixed h-full">
+<div class="p-6 flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-primary flex items-center justify-center text-white">
+<span class="material-symbols-outlined">auto_stories</span>
+</div>
+<div>
+<h1 class="text-lg font-bold leading-none">EduImpacto</h1>
+<p class="text-xs text-primary font-medium mt-1">Consultant Portal</p>
+</div>
+</div>
+<nav class="flex-1 px-4 space-y-2 mt-4">
+<a class="flex items-center gap-3 px-3 py-2 text-slate-600 dark:text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800 rounded-lg transition-colors" href="#">
+<span class="material-symbols-outlined">dashboard</span>
+<span class="text-sm font-semibold">Dashboard</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 text-slate-600 dark:text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800 rounded-lg transition-colors" href="#">
+<span class="material-symbols-outlined">group</span>
+<span class="text-sm font-semibold">Clients</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 text-slate-600 dark:text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800 rounded-lg transition-colors" href="#">
+<span class="material-symbols-outlined">description</span>
+<span class="text-sm font-semibold">ESG Reports</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 text-slate-600 dark:text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800 rounded-lg transition-colors" href="#">
+<span class="material-symbols-outlined">work</span>
+<span class="text-sm font-semibold">Portfolio</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 text-slate-600 dark:text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800 rounded-lg transition-colors" href="#">
+<span class="material-symbols-outlined">bar_chart</span>
+<span class="text-sm font-semibold">Analytics</span>
+</a>
+<div class="pt-4 mt-4 border-t border-slate-100 dark:border-slate-800">
+<a class="flex items-center gap-3 px-3 py-2 bg-primary/10 text-primary rounded-lg transition-colors" href="#">
+<span class="material-symbols-outlined">help</span>
+<span class="text-sm font-semibold">Support Center</span>
+</a>
+</div>
+</nav>
+<div class="p-4 border-t border-slate-100 dark:border-slate-800">
+<div class="flex items-center gap-3 p-2 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors cursor-pointer">
+<img alt="User profile" class="w-8 h-8 rounded-full border border-slate-200 shadow-sm" data-alt="Professional consultant headshot profile picture" src="https://lh3.googleusercontent.com/aida-public/AB6AXuByUsKnQRU2G0SIZsILWO01T4KwgBXR0FUI0ck2gAo9XWnl18JwirfCqA1RiY6KKBsnCN1xR45uQP4xgj12BWb2aL0VkB-SEnHXwFSnGg0wmitzYSVMSDsEKCJZcWs1tLsXH-MOmuMx9-Xnt7JORxkYAUUZ4YuhKoh89YN-rabm_6IF8vIFSGZOXqh-EfSvjFy-xpxRwew2FzSdvYcrqaKcB40dJ1DWLmM2LjJjLnwcMS2YhMEaIUhv0Hg038M50FXvX3BZ_FY0lhKG"/>
+<div class="flex-1 min-w-0">
+<p class="text-xs font-bold truncate">Alex Morgan</p>
+<p class="text-[10px] text-slate-500 truncate">Senior Consultant</p>
+</div>
+</div>
+</div>
+</aside>
+<!-- Main Content -->
+<main class="ml-64 flex-1">
+<!-- Hero Header Section -->
+<div class="bg-white dark:bg-background-dark border-b border-slate-200 dark:border-slate-800 pt-12 pb-16 px-12 relative overflow-hidden">
+<div class="absolute top-0 right-0 p-8 opacity-5">
+<span class="material-symbols-outlined text-[12rem]">support_agent</span>
+</div>
+<div class="max-w-4xl mx-auto text-center relative z-10">
+<h2 class="text-4xl font-extrabold text-slate-900 dark:text-slate-100 mb-4 tracking-tight">How can we help you today?</h2>
+<p class="text-slate-600 dark:text-slate-400 text-lg mb-8">Access our complete guide, search tutorials, or talk to our technical team.</p>
+<div class="relative max-w-2xl mx-auto">
+<span class="material-symbols-outlined absolute left-4 top-1/2 -translate-y-1/2 text-slate-400">search</span>
+<input class="w-full pl-12 pr-4 py-4 rounded-xl border-slate-200 dark:border-slate-800 bg-slate-50 dark:bg-slate-900/50 focus:ring-2 focus:ring-primary focus:border-transparent transition-all shadow-sm" placeholder="Search for help articles, tutorials, and ESG guides..." type="text"/>
+<button class="absolute right-2 top-1/2 -translate-y-1/2 bg-primary text-white px-6 py-2 rounded-lg font-semibold text-sm hover:bg-primary/90 transition-colors shadow-sm">
+                            Search
+                        </button>
+</div>
+<div class="mt-4 flex justify-center gap-4 text-xs font-medium text-slate-500">
+<span>Popular: </span>
+<a class="text-primary hover:underline" href="#">Exporting PDF</a>
+<a class="text-primary hover:underline" href="#">API Access</a>
+<a class="text-primary hover:underline" href="#">User Roles</a>
+</div>
+</div>
+</div>
+<div class="max-w-6xl mx-auto px-12 py-12">
+<!-- Action Cards -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-16">
+<div class="bg-white dark:bg-background-dark p-6 rounded-xl border border-slate-200 dark:border-slate-800 hover:shadow-lg transition-shadow group cursor-pointer">
+<div class="w-12 h-12 bg-primary/10 rounded-lg flex items-center justify-center text-primary mb-4 group-hover:bg-primary group-hover:text-white transition-colors">
+<span class="material-symbols-outlined">add_task</span>
+</div>
+<h3 class="font-bold text-lg mb-2">Open New Ticket</h3>
+<p class="text-sm text-slate-500 dark:text-slate-400 mb-4">Submit a request directly to our specialized technical team.</p>
+<span class="text-primary text-sm font-bold flex items-center gap-1">Get started <span class="material-symbols-outlined text-xs">arrow_forward</span></span>
+</div>
+<div class="bg-white dark:bg-background-dark p-6 rounded-xl border border-slate-200 dark:border-slate-800 hover:shadow-lg transition-shadow group cursor-pointer">
+<div class="w-12 h-12 bg-primary/10 rounded-lg flex items-center justify-center text-primary mb-4 group-hover:bg-primary group-hover:text-white transition-colors">
+<span class="material-symbols-outlined">forum</span>
+</div>
+<h3 class="font-bold text-lg mb-2">Live Chat</h3>
+<p class="text-sm text-slate-500 dark:text-slate-400 mb-4">Average response time: &lt; 5 mins. Available 9 AM - 6 PM EST.</p>
+<span class="text-primary text-sm font-bold flex items-center gap-1">Start chatting <span class="material-symbols-outlined text-xs">arrow_forward</span></span>
+</div>
+<div class="bg-white dark:bg-background-dark p-6 rounded-xl border border-slate-200 dark:border-slate-800 hover:shadow-lg transition-shadow group cursor-pointer">
+<div class="w-12 h-12 bg-primary/10 rounded-lg flex items-center justify-center text-primary mb-4 group-hover:bg-primary group-hover:text-white transition-colors">
+<span class="material-symbols-outlined">confirmation_number</span>
+</div>
+<h3 class="font-bold text-lg mb-2">Ticket Status</h3>
+<p class="text-sm text-slate-500 dark:text-slate-400 mb-4">You have <span class="text-primary font-bold">2 active tickets</span> currently being reviewed.</p>
+<span class="text-primary text-sm font-bold flex items-center gap-1">Track updates <span class="material-symbols-outlined text-xs">arrow_forward</span></span>
+</div>
+</div>
+<!-- Featured FAQ -->
+<div class="mb-16">
+<div class="flex items-end justify-between mb-8">
+<div>
+<h2 class="text-2xl font-bold mb-2">Featured Topics &amp; FAQ</h2>
+<p class="text-slate-500">Quick answers to the most common questions from consultants.</p>
+</div>
+<a class="text-primary font-bold text-sm hover:underline" href="#">View all FAQs</a>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<div class="flex flex-col gap-4">
+<div class="aspect-video w-full bg-slate-200 rounded-lg overflow-hidden">
+<img alt="Reporting" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500" data-alt="Screenshot of data charts and report export dashboard" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB0STPxQMr4c0YUOh36TtFwLGg7vq-aReAeYapN54sKqOtBh1Ab0Sv9nYSChs2H-86xGIzvO3BcMNLYxi7kfl2jLLUIEIS6Knp02SL27rg_3jcPUBUFbV79_vcub9wceHi4uKJpRc71Z9pkxi1ZmW27cIV9kb-5geE4s809Bety4wtz3q6oeXKnFfBCLVRLPH8U5ByZZ0ggHl43MbpaalSaXDKmgVFVeXFVPg6JDOYz25PzGM0eowQMge5FD4o0mvg0livrOBQh22CK"/>
+</div>
+<h4 class="font-bold leading-tight">How to export reports in various formats</h4>
+<p class="text-sm text-slate-500">Learn how to customize and download comprehensive PDF, XLS, and PPT reports for your clients.</p>
+<a class="text-sm font-bold text-primary inline-flex items-center gap-1" href="#">Read article <span class="material-symbols-outlined text-xs">open_in_new</span></a>
+</div>
+<div class="flex flex-col gap-4">
+<div class="aspect-video w-full bg-slate-200 rounded-lg overflow-hidden">
+<img alt="Portfolio" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500" data-alt="Business team discussing portfolio strategy in a modern office" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDYWnzeQfIeDueL_GKSDf4PbryLlLq9wZhQI6XOxGT_qSLvUvMY5gvlKDI84tddqfThtD2wVulZptXP4LzJ6kbMZjkKZAYH5__ycddcFH7ewRN2AvjIGpdHYlhTad-2hWE8RHsCyk9UBlmiIxzaAdlbHu_uztaEGqyqvPVMGU8KTP2TxLf2kEyCF6GgkzUwbx5z2bZxmAgCGHMhrPpDovMvxPyfu23s4a5BfbaiQx1WFdKazB1ikS3QzGPfv5_FuhgxUcxae9oXtAm4"/>
+</div>
+<h4 class="font-bold leading-tight">Managing large client portfolios effectively</h4>
+<p class="text-sm text-slate-500">Best practices for organizing and tracking 50+ active client accounts without losing focus.</p>
+<a class="text-sm font-bold text-primary inline-flex items-center gap-1" href="#">Read article <span class="material-symbols-outlined text-xs">open_in_new</span></a>
+</div>
+<div class="flex flex-col gap-4">
+<div class="aspect-video w-full bg-slate-200 rounded-lg overflow-hidden">
+<img alt="ESG Scoring" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500" data-alt="Abstract visualization of ESG data scoring and metrics" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA3cK88FL1grl_D3Hkb3drMP3OxB8IpJwxHVEDcB9eKiEVDeSayUJvvcLKckqRRPBjiFUt7XTtdQzpwKeVNYMLs4SM4Es0PrBTKaj1F8nRiphOTXIeww6M3c2Ok4GfdGnHdwzYsEVeE2XA56nWwrDYA237IqR4V8C7Is1ocX-Xepcj2EXjk2QqjXzzw9s4Kr1c3L6W5z_SAAN__5AHGQl4ZAB98t0Vulo3sRio0dne65k2fyQnOe6jK_JmiGco-suZqPVlmZ_lorR5R"/>
+</div>
+<h4 class="font-bold leading-tight">Understanding ESG scores methodology</h4>
+<p class="text-sm text-slate-500">A deep dive into the algorithms and environmental metrics behind our proprietary scoring system.</p>
+<a class="text-sm font-bold text-primary inline-flex items-center gap-1" href="#">Read article <span class="material-symbols-outlined text-xs">open_in_new</span></a>
+</div>
+</div>
+</div>
+<!-- Knowledge Base Categories -->
+<div>
+<h2 class="text-2xl font-bold mb-8">Knowledge Base</h2>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+<!-- Tutorials -->
+<div class="border border-slate-200 dark:border-slate-800 rounded-xl p-6 bg-white dark:bg-background-dark">
+<div class="flex items-center gap-3 mb-6">
+<span class="material-symbols-outlined text-primary">play_circle</span>
+<h3 class="font-bold">Tutorials</h3>
+</div>
+<ul class="space-y-4">
+<li><a class="text-sm text-slate-600 dark:text-slate-400 hover:text-primary transition-colors flex items-center justify-between" href="#">Getting Started Guide <span class="material-symbols-outlined text-xs">chevron_right</span></a></li>
+<li><a class="text-sm text-slate-600 dark:text-slate-400 hover:text-primary transition-colors flex items-center justify-between" href="#">First Report Setup <span class="material-symbols-outlined text-xs">chevron_right</span></a></li>
+<li><a class="text-sm text-slate-600 dark:text-slate-400 hover:text-primary transition-colors flex items-center justify-between" href="#">Inviting Team Members <span class="material-symbols-outlined text-xs">chevron_right</span></a></li>
+<li><a class="text-sm text-slate-600 dark:text-slate-400 hover:text-primary transition-colors flex items-center justify-between" href="#">Customizing Themes <span class="material-symbols-outlined text-xs">chevron_right</span></a></li>
+</ul>
+<button class="mt-6 w-full py-2 text-xs font-bold border border-slate-200 dark:border-slate-800 rounded-lg hover:bg-slate-50 dark:hover:bg-slate-800 transition-colors">Browse all tutorials</button>
+</div>
+<!-- Technical Documentation -->
+<div class="border border-slate-200 dark:border-slate-800 rounded-xl p-6 bg-white dark:bg-background-dark">
+<div class="flex items-center gap-3 mb-6">
+<span class="material-symbols-outlined text-primary">terminal</span>
+<h3 class="font-bold">Tech Documentation</h3>
+</div>
+<ul class="space-y-4">
+<li><a class="text-sm text-slate-600 dark:text-slate-400 hover:text-primary transition-colors flex items-center justify-between" href="#">API Integration Docs <span class="material-symbols-outlined text-xs">chevron_right</span></a></li>
+<li><a class="text-sm text-slate-600 dark:text-slate-400 hover:text-primary transition-colors flex items-center justify-between" href="#">Webhook Configurations <span class="material-symbols-outlined text-xs">chevron_right</span></a></li>
+<li><a class="text-sm text-slate-600 dark:text-slate-400 hover:text-primary transition-colors flex items-center justify-between" href="#">Data Import Schemas <span class="material-symbols-outlined text-xs">chevron_right</span></a></li>
+<li><a class="text-sm text-slate-600 dark:text-slate-400 hover:text-primary transition-colors flex items-center justify-between" href="#">Security Protocols <span class="material-symbols-outlined text-xs">chevron_right</span></a></li>
+</ul>
+<button class="mt-6 w-full py-2 text-xs font-bold border border-slate-200 dark:border-slate-800 rounded-lg hover:bg-slate-50 dark:hover:bg-slate-800 transition-colors">Access technical portal</button>
+</div>
+<!-- Best Practices -->
+<div class="border border-slate-200 dark:border-slate-800 rounded-xl p-6 bg-white dark:bg-background-dark">
+<div class="flex items-center gap-3 mb-6">
+<span class="material-symbols-outlined text-primary">verified</span>
+<h3 class="font-bold">Best Practices</h3>
+</div>
+<ul class="space-y-4">
+<li><a class="text-sm text-slate-600 dark:text-slate-400 hover:text-primary transition-colors flex items-center justify-between" href="#">Consultant Workflow <span class="material-symbols-outlined text-xs">chevron_right</span></a></li>
+<li><a class="text-sm text-slate-600 dark:text-slate-400 hover:text-primary transition-colors flex items-center justify-between" href="#">Maximizing ESG Impact <span class="material-symbols-outlined text-xs">chevron_right</span></a></li>
+<li><a class="text-sm text-slate-600 dark:text-slate-400 hover:text-primary transition-colors flex items-center justify-between" href="#">Client Presentation Tips <span class="material-symbols-outlined text-xs">chevron_right</span></a></li>
+<li><a class="text-sm text-slate-600 dark:text-slate-400 hover:text-primary transition-colors flex items-center justify-between" href="#">Year-over-Year Tracking <span class="material-symbols-outlined text-xs">chevron_right</span></a></li>
+</ul>
+<button class="mt-6 w-full py-2 text-xs font-bold border border-slate-200 dark:border-slate-800 rounded-lg hover:bg-slate-50 dark:hover:bg-slate-800 transition-colors">Read case studies</button>
+</div>
+</div>
+</div>
+</div>
+<!-- Contact Section Modal-style Form (Inline) -->
+<div class="bg-primary/5 dark:bg-primary/10 border-t border-primary/20 mt-12 py-16 px-12">
+<div class="max-w-4xl mx-auto flex flex-col md:flex-row gap-12 items-start">
+<div class="flex-1">
+<h2 class="text-2xl font-bold mb-4">Can't find what you need?</h2>
+<p class="text-slate-600 dark:text-slate-400 mb-6">Our support team is available to help with any complex questions or technical issues you might encounter while managing your ESG portfolios.</p>
+<div class="space-y-4">
+<div class="flex items-center gap-3 text-slate-700 dark:text-slate-300">
+<span class="material-symbols-outlined text-primary">mail</span>
+<span class="text-sm">support@eduimpacto.com</span>
+</div>
+<div class="flex items-center gap-3 text-slate-700 dark:text-slate-300">
+<span class="material-symbols-outlined text-primary">call</span>
+<span class="text-sm">+1 (555) 0123-4567 (Toll-Free)</span>
+</div>
+<div class="flex items-center gap-3 text-slate-700 dark:text-slate-300">
+<span class="material-symbols-outlined text-primary">schedule</span>
+<span class="text-sm">Mon - Fri: 9:00 AM - 6:00 PM EST</span>
+</div>
+</div>
+</div>
+<div class="flex-1 w-full bg-white dark:bg-background-dark p-8 rounded-xl border border-slate-200 dark:border-slate-800 shadow-xl">
+<h3 class="font-bold text-lg mb-6">Open a Support Ticket</h3>
+<form class="space-y-4">
+<div>
+<label class="block text-xs font-bold text-slate-500 uppercase tracking-wider mb-2">Subject</label>
+<input class="w-full px-4 py-2 text-sm rounded-lg border-slate-200 dark:border-slate-800 bg-slate-50 dark:bg-slate-900/50 focus:ring-primary focus:border-primary" placeholder="Briefly describe the issue" type="text"/>
+</div>
+<div class="grid grid-cols-2 gap-4">
+<div>
+<label class="block text-xs font-bold text-slate-500 uppercase tracking-wider mb-2">Priority</label>
+<select class="w-full px-4 py-2 text-sm rounded-lg border-slate-200 dark:border-slate-800 bg-slate-50 dark:bg-slate-900/50 focus:ring-primary focus:border-primary">
+<option>Low</option>
+<option>Medium</option>
+<option>High</option>
+<option>Urgent</option>
+</select>
+</div>
+<div>
+<label class="block text-xs font-bold text-slate-500 uppercase tracking-wider mb-2">Category</label>
+<select class="w-full px-4 py-2 text-sm rounded-lg border-slate-200 dark:border-slate-800 bg-slate-50 dark:bg-slate-900/50 focus:ring-primary focus:border-primary">
+<option>Technical Issue</option>
+<option>Billing</option>
+<option>Feature Request</option>
+<option>Data Accuracy</option>
+</select>
+</div>
+</div>
+<div>
+<label class="block text-xs font-bold text-slate-500 uppercase tracking-wider mb-2">Message</label>
+<textarea class="w-full px-4 py-2 text-sm rounded-lg border-slate-200 dark:border-slate-800 bg-slate-50 dark:bg-slate-900/50 focus:ring-primary focus:border-primary resize-none" placeholder="Detailed description of your request..." rows="4"></textarea>
+</div>
+<button class="w-full bg-primary text-white py-3 rounded-lg font-bold hover:bg-primary/90 transition-colors shadow-lg shadow-primary/20" type="submit">
+                                Send Support Request
+                            </button>
+</form>
+</div>
+</div>
+</div>
+<!-- Footer -->
+<footer class="py-8 px-12 border-t border-slate-200 dark:border-slate-800 flex justify-between items-center text-xs text-slate-500">
+<p>© 2024 EduImpacto Global Services. All rights reserved.</p>
+<div class="flex gap-6">
+<a class="hover:text-primary" href="#">Privacy Policy</a>
+<a class="hover:text-primary" href="#">Terms of Service</a>
+<a class="hover:text-primary" href="#">System Status</a>
+</div>
+</footer>
+</main>
+</div>
+</body></html>

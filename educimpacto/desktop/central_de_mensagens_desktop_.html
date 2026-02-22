@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+
+<html lang="pt-BR"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Central de Mensagens | EduImpacto</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200;300;400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#17cf26",
+                        "background-light": "#f6f8f6",
+                        "background-dark": "#112112",
+                    },
+                    fontFamily: {
+                        "display": ["Manrope", "sans-serif"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+</head>
+<body class="bg-background-light font-display text-slate-900">
+<div class="relative flex h-screen w-full flex-col overflow-hidden">
+<!-- Header -->
+<header class="flex h-16 items-center justify-between border-b border-slate-200 bg-white px-8 shrink-0">
+<div class="flex items-center gap-8">
+<div class="flex items-center gap-3">
+<div class="bg-primary p-1.5 rounded-lg flex items-center justify-center">
+<span class="material-symbols-outlined text-white text-xl">account_balance</span>
+</div>
+<h2 class="text-slate-900 text-lg font-bold leading-tight">EduImpacto</h2>
+</div>
+<nav class="flex items-center gap-6">
+<a class="text-slate-500 hover:text-primary text-sm font-medium transition-colors" href="#">Dashboard</a>
+<a class="text-slate-500 hover:text-primary text-sm font-medium transition-colors" href="#">Clientes</a>
+<a class="text-primary text-sm font-bold border-b-2 border-primary h-16 flex items-center" href="#">Mensagens</a>
+<a class="text-slate-500 hover:text-primary text-sm font-medium transition-colors" href="#">Relatórios</a>
+</nav>
+</div>
+<div class="flex items-center gap-4">
+<label class="relative block w-64">
+<span class="absolute inset-y-0 left-0 flex items-center pl-3">
+<span class="material-symbols-outlined text-slate-400 text-lg">search</span>
+</span>
+<input class="w-full h-9 bg-slate-100 border-none rounded-lg pl-10 pr-4 text-sm focus:ring-1 focus:ring-primary focus:bg-white" placeholder="Pesquisar..." type="text"/>
+</label>
+<button class="relative p-2 rounded-full hover:bg-slate-100 text-slate-600 transition-colors">
+<span class="material-symbols-outlined">notifications</span>
+<span class="absolute top-1.5 right-1.5 w-2 h-2 bg-red-500 rounded-full border-2 border-white"></span>
+</button>
+<div class="h-8 w-px bg-slate-200 mx-1"></div>
+<div class="flex items-center gap-3 pl-1">
+<div class="text-right hidden sm:block">
+<p class="text-xs font-bold text-slate-900 leading-none">Consultor Mentor</p>
+<p class="text-[10px] text-slate-500 mt-1">Sênior ESG</p>
+</div>
+<img class="h-9 w-9 rounded-full object-cover border border-slate-200" data-alt="Profile picture of the consultant" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBzm6k8CaY6s-822POT5K0BFLCd0h2Qx5-hIdvRKSKMOuvLN05R9JZ-bPFCrWx5AVwrgo4pgqc2o2SFhzTo0ggve_D5_XrzIj5Yq3Jfzt1z2r8z_yLmxBSSUgeunjSmHK2JF3AMPqp60oM0Zb2Bk1y-qzxk9l4pst-AE9r2y4CmDpEVD1ZIqHA9QmbSvG6iZ_AyPaMxfBxVOXoYa1ubykSzJEVgKVhdjnxU-bJ19sssNM1pM88_8T_hJBHX8RwP54_AOrH3WTMhImAJ"/>
+</div>
+</div>
+</header>
+<!-- Main Content Layout -->
+<main class="flex flex-1 overflow-hidden">
+<!-- Left Sidebar: Inbox -->
+<aside class="w-80 flex flex-col bg-white border-r border-slate-200">
+<div class="p-6">
+<div class="flex items-center justify-between mb-4">
+<h1 class="text-xl font-bold text-slate-900 tracking-tight">Mensagens</h1>
+<button class="bg-primary/10 text-primary p-2 rounded-lg hover:bg-primary/20 transition-colors">
+<span class="material-symbols-outlined text-sm font-bold">add_comment</span>
+</button>
+</div>
+<div class="flex gap-2">
+<button class="flex-1 py-1.5 text-xs font-bold rounded-full bg-primary text-white">Todos</button>
+<button class="flex-1 py-1.5 text-xs font-medium rounded-full bg-slate-100 text-slate-600 hover:bg-slate-200 transition-colors">Não Lidas</button>
+<button class="flex-1 py-1.5 text-xs font-medium rounded-full bg-slate-100 text-slate-600 hover:bg-slate-200 transition-colors">Arquivadas</button>
+</div>
+</div>
+<div class="flex-1 overflow-y-auto scrollbar-hide">
+<!-- Chat List Items -->
+<div class="group relative flex items-center gap-3 px-6 py-4 bg-primary/5 border-l-4 border-primary cursor-pointer transition-all">
+<div class="relative flex-shrink-0">
+<img class="h-12 w-12 rounded-full object-cover" data-alt="Ricardo Oliveira profile picture" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAQkF9Byzskw1UAJHPumhWp9riWVW_hWMObAFg4zZ0ElWCxiwdhU-HNbADBIjul6P2Es9gu-ab8rrQN6rng8LIMg02MeHGVbuYFRj1csKD0m_KSMVFsp3CLso58kzIDgsWMunczeXisvOwD7Ay65g9bQ-NKoc6YesNsDzEDyMTKwRFKSn5wh5KL-1cyaDIO_72nSd5yUSxP-XwGhC-xRU-dl6dHIaA3CO_ipfl9mfHt5cfzUlBdywgdyWbuvD0-ByfDQfaKv0DsiHSN"/>
+<span class="absolute bottom-0 right-0 h-3 w-3 bg-primary border-2 border-white rounded-full"></span>
+</div>
+<div class="flex-1 min-w-0">
+<div class="flex items-center justify-between mb-0.5">
+<h3 class="text-sm font-bold text-slate-900 truncate">Ricardo Oliveira</h3>
+<span class="text-[10px] text-primary font-bold">14:20</span>
+</div>
+<p class="text-xs text-slate-500 font-semibold mb-1">EduTech Solutions</p>
+<p class="text-xs text-slate-600 truncate font-medium italic">"Olá! Subi o relatório de emissões..."</p>
+</div>
+</div>
+<div class="group flex items-center gap-3 px-6 py-4 hover:bg-slate-50 cursor-pointer transition-all border-l-4 border-transparent">
+<div class="relative flex-shrink-0">
+<img class="h-12 w-12 rounded-full object-cover" data-alt="Maria Silva profile picture" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA369iCqqI64rgaLR9MmePCnITvNfr6K-ElpobsBQd3BiuYWvlQve_w7k7bY1yHOT2d9hqegtkMwoIQzOchyzaWlREiw7Nl30Mg7tout1xa0TC3stA3CDzS5klcw-SLluPONOpS9tLTCTDuftOBijA_yM-KyoDPz13sfsm13NjyOiR-2-KwvCQcc6DsC4N_ZkoenokKkr-SSCVuRYMkd2dG7mZldlsh515fTYnrWu9PH5NqR61_GMBZBP9C9YMfC7RhdY5SuRDrWkth"/>
+</div>
+<div class="flex-1 min-w-0">
+<div class="flex items-center justify-between mb-0.5">
+<h3 class="text-sm font-bold text-slate-900 truncate">Maria Silva</h3>
+<span class="text-[10px] text-slate-400">Ontem</span>
+</div>
+<p class="text-xs text-slate-500 font-semibold mb-1">Global Green Ltda</p>
+<p class="text-xs text-slate-500 truncate">Aguardando revisão do Nível 2...</p>
+</div>
+</div>
+<div class="group flex items-center gap-3 px-6 py-4 hover:bg-slate-50 cursor-pointer transition-all border-l-4 border-transparent">
+<div class="relative flex-shrink-0">
+<img class="h-12 w-12 rounded-full object-cover" data-alt="João Santos profile picture" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBLFBqeF9b5_TSt6tH29TrWLq8dvrQwIqK8SjqC7varWZ_j64eyzUhyHKFHwoQSWg2-pKj5FaA0lgqJDRwbsr9a3iNXRZlT1lQU4-9iDaNBgIoeXMcrPMw_kbdQSTgcwX3r-0t1vl_UTm563WgGmwp63CyO2oVrPoadqmJAVT9eZ4mgj9PD1xAalaQTy37cu_yT353G-wsn46JnblaWdqifGdXgMmigKtNOhxNIkK-EJuuf6tC6zc2uyAB9bNo_UNA8sZ1_N5inxDo-"/>
+<span class="absolute bottom-0 right-0 bg-white p-0.5 rounded-full">
+<span class="flex h-4 w-4 items-center justify-center rounded-full bg-primary text-[8px] font-bold text-white">2</span>
+</span>
+</div>
+<div class="flex-1 min-w-0">
+<div class="flex items-center justify-between mb-0.5">
+<h3 class="text-sm font-bold text-slate-900 truncate">João Santos</h3>
+<span class="text-[10px] text-primary font-bold">Seg</span>
+</div>
+<p class="text-xs text-slate-500 font-semibold mb-1">AgroSustentável</p>
+<p class="text-xs text-slate-600 truncate font-bold">Novas evidências carregadas</p>
+</div>
+</div>
+<div class="group flex items-center gap-3 px-6 py-4 hover:bg-slate-50 cursor-pointer transition-all border-l-4 border-transparent">
+<div class="relative flex-shrink-0">
+<div class="h-12 w-12 rounded-full bg-slate-100 flex items-center justify-center text-slate-400">
+<span class="material-symbols-outlined">corporate_fare</span>
+</div>
+</div>
+<div class="flex-1 min-w-0">
+<div class="flex items-center justify-between mb-0.5">
+<h3 class="text-sm font-bold text-slate-900 truncate">TechNova Ltda</h3>
+<span class="text-[10px] text-slate-400">12 Out</span>
+</div>
+<p class="text-xs text-slate-500 font-semibold mb-1">Consultoria Geral</p>
+<p class="text-xs text-slate-500 truncate">Projeto finalizado com sucesso.</p>
+</div>
+</div>
+</div>
+</aside>
+<!-- Middle Pane: Active Conversation -->
+<section class="flex-1 flex flex-col bg-slate-50">
+<!-- Chat Header -->
+<div class="h-16 flex items-center justify-between px-6 bg-white border-b border-slate-200">
+<div class="flex items-center gap-3">
+<div class="relative">
+<img class="h-10 w-10 rounded-full object-cover" data-alt="Active client Ricardo" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBPLzXdU01RIhZ4JMwrqdspB0aJNpJsdKAYt5j_jRvgKql-iqBhtaBUKWcNbmJdeVJZzgFz5JexETaVOEB91uYTzW_p7kKOUVCy3NEsgEpWHkqdZXVo_d-Y5ItACjVRxT-nMIzWr-5JIzrmf-N5E19rSOPXT8rSwRRK1ICD_L88vMBU21sFa0Z_4yPEg257RGvFfUhnmRP5v5nyHnlpa_fvHQR_ZBGNzOrt240ZTsGl63Hlq-QDMQfhFbXJrWMKBBhGjLPJJoBbqYbU"/>
+<span class="absolute -bottom-0.5 -right-0.5 h-3 w-3 bg-primary border-2 border-white rounded-full"></span>
+</div>
+<div>
+<h2 class="text-sm font-bold text-slate-900 leading-tight">Ricardo Oliveira</h2>
+<div class="flex items-center gap-1.5">
+<p class="text-[10px] font-semibold text-slate-500 uppercase tracking-wider">EduTech Solutions</p>
+<span class="h-1 w-1 bg-slate-300 rounded-full"></span>
+<span class="text-[10px] text-primary font-bold">Online</span>
+</div>
+</div>
+</div>
+<div class="flex items-center gap-2">
+<button class="p-2 text-slate-400 hover:text-slate-600 hover:bg-slate-100 rounded-lg transition-all">
+<span class="material-symbols-outlined text-xl">video_call</span>
+</button>
+<button class="p-2 text-slate-400 hover:text-slate-600 hover:bg-slate-100 rounded-lg transition-all">
+<span class="material-symbols-outlined text-xl">call</span>
+</button>
+<div class="w-px h-6 bg-slate-200 mx-1"></div>
+<button class="p-2 text-slate-400 hover:text-slate-600 hover:bg-slate-100 rounded-lg transition-all">
+<span class="material-symbols-outlined text-xl">more_vert</span>
+</button>
+</div>
+</div>
+<!-- Messages Thread -->
+<div class="flex-1 overflow-y-auto p-6 space-y-6">
+<div class="flex justify-center">
+<span class="px-3 py-1 bg-slate-200/50 text-slate-500 text-[10px] font-bold rounded-full uppercase tracking-widest">Hoje</span>
+</div>
+<!-- Mentor Message -->
+<div class="flex flex-col items-end gap-1 max-w-[80%] ml-auto">
+<div class="bg-primary text-white px-4 py-3 rounded-xl rounded-tr-none shadow-sm shadow-primary/20">
+<p class="text-sm leading-relaxed">Olá Ricardo! Notei que vocês atualizaram o painel de resíduos. Ficou excelente. Como está o progresso com a certificação ISO 14001?</p>
+</div>
+<div class="flex items-center gap-1">
+<span class="text-[10px] text-slate-400 font-medium">10:45 AM</span>
+<span class="material-symbols-outlined text-[14px] text-primary">done_all</span>
+</div>
+</div>
+<!-- Client Message -->
+<div class="flex flex-col items-start gap-1 max-w-[80%]">
+<div class="bg-white text-slate-700 px-4 py-3 rounded-xl rounded-tl-none shadow-sm border border-slate-200">
+<p class="text-sm leading-relaxed">Olá, mestre! Sim, estamos avançando bem. Sobre a ISO, já temos 80% da documentação pronta. Acabei de subir o último relatório de emissões para você dar uma olhada.</p>
+</div>
+<span class="text-[10px] text-slate-400 font-medium ml-1">11:02 AM</span>
+</div>
+<!-- System Notification -->
+<div class="flex items-center gap-3 px-4 py-2 bg-primary/5 rounded-lg border border-primary/10">
+<div class="h-8 w-8 rounded-full bg-primary/20 flex items-center justify-center text-primary shrink-0">
+<span class="material-symbols-outlined text-lg">upload_file</span>
+</div>
+<div class="flex-1 min-w-0">
+<p class="text-xs font-bold text-slate-800">Nova evidência carregada</p>
+<p class="text-[10px] text-slate-500 italic truncate">Relatório_Impacto_Sócio_Ambiental_Q3.pdf</p>
+</div>
+<button class="text-[10px] font-bold text-primary hover:underline">VER ARQUIVO</button>
+</div>
+<!-- Client Message -->
+<div class="flex flex-col items-start gap-1 max-w-[80%]">
+<div class="bg-white text-slate-700 px-4 py-3 rounded-xl rounded-tl-none shadow-sm border border-slate-200">
+<p class="text-sm leading-relaxed">Consegue revisar até amanhã? Precisamos apresentar para o conselho na quarta.</p>
+</div>
+<span class="text-[10px] text-slate-400 font-medium ml-1">11:05 AM</span>
+</div>
+</div>
+<!-- Chat Input Area -->
+<div class="bg-white border-t border-slate-200 p-4">
+<div class="flex items-center gap-2 mb-3 px-2">
+<button class="p-1.5 text-slate-400 hover:text-primary rounded hover:bg-slate-100 transition-colors">
+<span class="material-symbols-outlined text-lg">format_bold</span>
+</button>
+<button class="p-1.5 text-slate-400 hover:text-primary rounded hover:bg-slate-100 transition-colors">
+<span class="material-symbols-outlined text-lg">format_italic</span>
+</button>
+<button class="p-1.5 text-slate-400 hover:text-primary rounded hover:bg-slate-100 transition-colors">
+<span class="material-symbols-outlined text-lg">format_list_bulleted</span>
+</button>
+<button class="p-1.5 text-slate-400 hover:text-primary rounded hover:bg-slate-100 transition-colors">
+<span class="material-symbols-outlined text-lg">link</span>
+</button>
+<div class="w-px h-4 bg-slate-200 mx-1"></div>
+<button class="p-1.5 text-slate-400 hover:text-primary rounded hover:bg-slate-100 transition-colors">
+<span class="material-symbols-outlined text-lg">sentiment_satisfied</span>
+</button>
+</div>
+<div class="flex items-end gap-3">
+<button class="flex-shrink-0 p-2.5 text-slate-400 hover:text-primary hover:bg-primary/10 rounded-xl transition-all border border-slate-200">
+<span class="material-symbols-outlined text-xl">attach_file</span>
+</button>
+<div class="flex-1 relative">
+<textarea class="w-full bg-slate-100 border-none rounded-xl py-3 px-4 text-sm focus:ring-1 focus:ring-primary focus:bg-white resize-none" placeholder="Escreva sua mensagem aqui..." rows="1"></textarea>
+</div>
+<button class="flex-shrink-0 bg-primary text-white h-11 w-11 flex items-center justify-center rounded-xl hover:bg-green-600 transition-all shadow-lg shadow-primary/30">
+<span class="material-symbols-outlined">send</span>
+</button>
+</div>
+</div>
+</section>
+<!-- Right Sidebar: Client Context -->
+<aside class="w-72 flex flex-col bg-white border-l border-slate-200 overflow-y-auto">
+<div class="p-6">
+<h3 class="text-xs font-bold text-slate-400 uppercase tracking-widest mb-6">Visão Geral do Cliente</h3>
+<!-- ESG Score Section -->
+<div class="mb-8 p-5 bg-gradient-to-br from-slate-900 to-slate-800 rounded-2xl text-white relative overflow-hidden">
+<div class="relative z-10">
+<p class="text-xs font-medium text-slate-300 mb-1">Pontuação ESG</p>
+<div class="flex items-baseline gap-2">
+<span class="text-4xl font-black text-primary">78</span>
+<span class="text-slate-400 text-sm">/ 100</span>
+</div>
+<div class="mt-4 flex items-center gap-2">
+<div class="h-1.5 flex-1 bg-slate-700 rounded-full overflow-hidden">
+<div class="h-full bg-primary" style="width: 78%"></div>
+</div>
+<span class="text-[10px] font-bold text-primary uppercase">Bom</span>
+</div>
+</div>
+<div class="absolute -right-4 -bottom-4 opacity-10">
+<span class="material-symbols-outlined text-8xl">verified_user</span>
+</div>
+</div>
+<!-- Level Indicator -->
+<div class="mb-8">
+<div class="flex items-center justify-between mb-2">
+<h4 class="text-sm font-bold text-slate-900">Nível Atual</h4>
+<span class="text-xs font-bold text-primary">Nível 3</span>
+</div>
+<div class="p-3 border border-slate-100 bg-slate-50 rounded-lg flex items-center gap-3">
+<div class="h-8 w-8 rounded-lg bg-primary/20 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-lg">military_tech</span>
+</div>
+<div>
+<p class="text-xs font-bold text-slate-800">Avançado</p>
+<p class="text-[10px] text-slate-500">Próximo: ESG Expert</p>
+</div>
+</div>
+</div>
+<!-- Recent Evidence -->
+<div class="mb-6">
+<div class="flex items-center justify-between mb-4">
+<h4 class="text-sm font-bold text-slate-900">Evidências Recentes</h4>
+<button class="text-[10px] font-bold text-primary hover:underline">Ver Todas</button>
+</div>
+<div class="space-y-3">
+<div class="flex items-center gap-3 p-2 hover:bg-slate-50 rounded-lg group cursor-pointer border border-transparent hover:border-slate-100 transition-all">
+<div class="h-8 w-8 flex-shrink-0 bg-red-100 text-red-600 rounded flex items-center justify-center">
+<span class="material-symbols-outlined text-sm font-bold">picture_as_pdf</span>
+</div>
+<div class="flex-1 min-w-0">
+<p class="text-[11px] font-bold text-slate-800 truncate">Relatorio_Ambiental_Q3.pdf</p>
+<p class="text-[9px] text-slate-500">Hoje, 11:02 • 4.2 MB</p>
+</div>
+</div>
+<div class="flex items-center gap-3 p-2 hover:bg-slate-50 rounded-lg group cursor-pointer border border-transparent hover:border-slate-100 transition-all">
+<div class="h-8 w-8 flex-shrink-0 bg-blue-100 text-blue-600 rounded flex items-center justify-center">
+<span class="material-symbols-outlined text-sm font-bold">image</span>
+</div>
+<div class="flex-1 min-w-0">
+<p class="text-[11px] font-bold text-slate-800 truncate">Certificado_ISO_14001.jpg</p>
+<p class="text-[9px] text-slate-500">12 Out • 1.8 MB</p>
+</div>
+</div>
+<div class="flex items-center gap-3 p-2 hover:bg-slate-50 rounded-lg group cursor-pointer border border-transparent hover:border-slate-100 transition-all">
+<div class="h-8 w-8 flex-shrink-0 bg-green-100 text-green-600 rounded flex items-center justify-center">
+<span class="material-symbols-outlined text-sm font-bold">description</span>
+</div>
+<div class="flex-1 min-w-0">
+<p class="text-[11px] font-bold text-slate-800 truncate">Planilha_Residuos.xlsx</p>
+<p class="text-[9px] text-slate-500">08 Out • 256 KB</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Action Shortcut -->
+<button class="w-full mt-4 py-3 bg-slate-900 text-white rounded-xl text-xs font-bold flex items-center justify-center gap-2 hover:bg-slate-800 transition-all">
+<span class="material-symbols-outlined text-sm">assignment_turned_in</span>
+                    Ver Perfil Completo
+                </button>
+</div>
+</aside>
+</main>
+</div>
+</body></html>

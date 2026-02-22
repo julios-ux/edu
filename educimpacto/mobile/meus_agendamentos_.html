@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+
+<html lang="pt-BR"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>EduImpacto - Meus Agendamentos</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#17cf26",
+                        "background-light": "#f6f8f6",
+                        "background-dark": "#112112",
+                    },
+                    fontFamily: {
+                        "display": ["Manrope", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Manrope', sans-serif;
+        }
+        .hide-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .hide-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 min-h-screen flex flex-col">
+<!-- Header -->
+<header class="sticky top-0 z-20 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-md border-b border-slate-200 dark:border-slate-800">
+<div class="flex items-center justify-between px-4 h-16">
+<a href="agendamento_de_reuniões_.html" class="p-2 hover:bg-slate-100 dark:hover:bg-slate-800 rounded-full transition-colors">
+<span class="material-symbols-outlined text-slate-700 dark:text-slate-300">arrow_back</span>
+</a>
+<h1 class="text-lg font-bold tracking-tight">Meus Agendamentos</h1>
+<a href="notificações_e_alertas_.html" class="p-2 hover:bg-slate-100 dark:hover:bg-slate-800 rounded-full transition-colors">
+<span class="material-symbols-outlined text-slate-700 dark:text-slate-300">notifications</span>
+</a>
+</div>
+<!-- Tabs -->
+<div class="flex px-4">
+<button class="flex-1 py-3 text-sm font-bold border-b-2 border-primary text-primary">
+                Próximos
+            </button>
+<button class="flex-1 py-3 text-sm font-semibold border-b-2 border-transparent text-slate-500 dark:text-slate-400 hover:text-slate-700 dark:hover:text-slate-200">
+                Histórico
+            </button>
+</div>
+</header>
+<!-- Main Content -->
+<main class="flex-1 overflow-y-auto px-4 py-6 space-y-6 pb-24">
+<!-- Section: This Week -->
+<section>
+<h2 class="text-base font-bold mb-4 text-slate-800 dark:text-slate-200">Esta semana</h2>
+<div class="space-y-4">
+<!-- Card 1: Confirmed/Active -->
+<div class="bg-white dark:bg-slate-900 rounded-xl shadow-sm border border-slate-100 dark:border-slate-800 overflow-hidden">
+<div class="p-4">
+<div class="flex justify-between items-start mb-3">
+<div class="flex items-center gap-3">
+<div class="w-12 h-12 rounded-full overflow-hidden border-2 border-primary/20">
+<img class="w-full h-full object-cover" data-alt="Professional female mentor portrait" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDtsRAdVgVmPzJkOVwJYq009qV2yBa3ilJfs10eBuqJD1ln--kywajWX6z46tKgLy_bMDZEGWLSg6VJkfo9HSYAgYUBV0V4AW6fGRW5SSnpJCnqLI_tEKQxKkDM05TnC911k015kJzHIKSH5MIlzPr46OxGULloZWb8aFRJDEAbyeEJ_qym-0mnMNPcS9Du71BVrrLSBd_FuEu5g8cyXRSzzLgqEor2DqwJ1bOLNsLAA3nFkMb6d7ZwDj6kQPTN3vc27GTeRIJ_O1S0"/>
+</div>
+<div>
+<h3 class="font-bold text-slate-900 dark:text-white leading-none">Dra. Ana Silveira</h3>
+<span class="inline-block mt-1 px-2 py-0.5 rounded text-[10px] font-bold uppercase tracking-wider bg-primary/10 text-primary">Sustentabilidade</span>
+</div>
+</div>
+<span class="px-2 py-1 rounded-lg bg-green-100 dark:bg-green-900/30 text-green-700 dark:text-green-400 text-xs font-bold">
+                                Confirmado
+                            </span>
+</div>
+<div class="space-y-2 mb-4">
+<div class="flex items-center gap-2 text-sm text-slate-600 dark:text-slate-400">
+<span class="material-symbols-outlined text-sm text-primary">calendar_today</span>
+<span>Amanhã, 14 de Outubro</span>
+</div>
+<div class="flex items-center gap-2 text-sm text-slate-600 dark:text-slate-400">
+<span class="material-symbols-outlined text-sm text-primary">schedule</span>
+<span>14:00 - 15:00 (60 min)</span>
+</div>
+<div class="flex items-center gap-2 text-sm text-slate-600 dark:text-slate-400">
+<span class="material-symbols-outlined text-sm text-primary">video_camera_front</span>
+<span>Google Meet</span>
+</div>
+</div>
+<div class="grid grid-cols-2 gap-3">
+<button class="py-2.5 px-4 rounded-lg border border-slate-200 dark:border-slate-700 text-sm font-bold text-slate-700 dark:text-slate-300 hover:bg-slate-50 dark:hover:bg-slate-800 transition-colors">
+                                Ver Detalhes
+                            </button>
+<button class="py-2.5 px-4 rounded-lg bg-primary text-slate-900 text-sm font-bold hover:brightness-110 transition-all flex items-center justify-center gap-2 shadow-lg shadow-primary/20">
+<span class="material-symbols-outlined text-lg">videocam</span>
+                                Entrar
+                            </button>
+</div>
+</div>
+</div>
+<!-- Card 2: Pending -->
+<div class="bg-white dark:bg-slate-900 rounded-xl shadow-sm border border-slate-100 dark:border-slate-800 overflow-hidden">
+<div class="p-4">
+<div class="flex justify-between items-start mb-3">
+<div class="flex items-center gap-3">
+<div class="w-12 h-12 rounded-full overflow-hidden border-2 border-slate-100 dark:border-slate-800">
+<img class="w-full h-full object-cover" data-alt="Portrait of a male business mentor" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDH9Y_dCGDnO5_o4tJ5ShRA6R5wGvsKWkuN-2b3jGNNVp_p2Ckid2zHOmcoWx6Dos8808om0ShKeJ2cS4cRVeXwlN8HWHzbR0ytwxigsobs8F2wSrpX5fOvPkOAKEsM45kvvovPpwOk8gkcUeRyfVAtow-6pNmVaN_XnIkDuNh_8m5kSFsqHGU45cJTWSuTCxgLAdOtKB3Krq8evGKSODWIpVxOFjzaXiLOtnRZBO88H-I_hWP9v8JRY3JHhIzW3PG5eRNv1i-nzrpk"/>
+</div>
+<div>
+<h3 class="font-bold text-slate-900 dark:text-white leading-none">Ricardo Mendes</h3>
+<span class="inline-block mt-1 px-2 py-0.5 rounded text-[10px] font-bold uppercase tracking-wider bg-slate-100 dark:bg-slate-800 text-slate-500">Governança</span>
+</div>
+</div>
+<span class="px-2 py-1 rounded-lg bg-amber-100 dark:bg-amber-900/30 text-amber-700 dark:text-amber-400 text-xs font-bold">
+                                Pendente
+                            </span>
+</div>
+<div class="space-y-2 mb-4">
+<div class="flex items-center gap-2 text-sm text-slate-600 dark:text-slate-400">
+<span class="material-symbols-outlined text-sm text-slate-400">calendar_today</span>
+<span>Quinta, 17 de Outubro</span>
+</div>
+<div class="flex items-center gap-2 text-sm text-slate-600 dark:text-slate-400">
+<span class="material-symbols-outlined text-sm text-slate-400">schedule</span>
+<span>10:30 - 11:30</span>
+</div>
+<div class="flex items-center gap-2 text-sm text-slate-600 dark:text-slate-400">
+<span class="material-symbols-outlined text-sm text-slate-400">location_on</span>
+<span>Presencial (Hub Inovação)</span>
+</div>
+</div>
+<div class="flex gap-3">
+<button class="flex-1 py-2.5 px-4 rounded-lg border border-slate-200 dark:border-slate-700 text-sm font-bold text-slate-700 dark:text-slate-300 hover:bg-slate-50 dark:hover:bg-slate-800 transition-colors">
+                                Reprogramar
+                            </button>
+<button class="flex-1 py-2.5 px-4 rounded-lg bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-400 text-sm font-bold cursor-not-allowed opacity-60">
+                                Detalhes
+                            </button>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Section: Next Week -->
+<section>
+<h2 class="text-base font-bold mb-4 text-slate-800 dark:text-slate-200">Próxima semana</h2>
+<div class="bg-white dark:bg-slate-900 rounded-xl shadow-sm border border-slate-100 dark:border-slate-800 overflow-hidden">
+<div class="p-4">
+<div class="flex justify-between items-start mb-3">
+<div class="flex items-center gap-3">
+<div class="w-12 h-12 rounded-full overflow-hidden border-2 border-primary/20">
+<img class="w-full h-full object-cover" data-alt="Portrait of a smiling mentor woman" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBhVBCdFd4g2XO_Fs-MUziOCS22Mr9aFTvCSD5gHmHsZX39DFEhTsKaiZiOsaMZ3Lmxle-XVMt6pd8CfrWY_0R1fQfekHUhG6rzoLcXbZ-OPeV_17pYDNddLPvVMMWTNrvzCMFLVgTXdTezAceDDuX5TcxjlzMt_XDA0TNk1xOejvahxowsWtUEqk32EZd4QtsVHsvK9pboNU5waJULw7av4tJtp6wgD_jXhw96ygTzElbSKnzqIvAh1m93ZK1e7QYiXRNom9Ljkz5u"/>
+</div>
+<div>
+<h3 class="font-bold text-slate-900 dark:text-white leading-none">Marina Costa</h3>
+<span class="inline-block mt-1 px-2 py-0.5 rounded text-[10px] font-bold uppercase tracking-wider bg-primary/10 text-primary">Impacto Social</span>
+</div>
+</div>
+<span class="px-2 py-1 rounded-lg bg-green-100 dark:bg-green-900/30 text-green-700 dark:text-green-400 text-xs font-bold">
+                            Confirmado
+                        </span>
+</div>
+<div class="space-y-2 mb-4">
+<div class="flex items-center gap-2 text-sm text-slate-600 dark:text-slate-400">
+<span class="material-symbols-outlined text-sm text-primary">calendar_today</span>
+<span>Segunda, 21 de Outubro</span>
+</div>
+<div class="flex items-center gap-2 text-sm text-slate-600 dark:text-slate-400">
+<span class="material-symbols-outlined text-sm text-primary">schedule</span>
+<span>16:00 - 17:00</span>
+</div>
+</div>
+<button class="w-full py-2.5 px-4 rounded-lg border border-slate-200 dark:border-slate-700 text-sm font-bold text-slate-700 dark:text-slate-300 hover:bg-slate-50 dark:hover:bg-slate-800 transition-colors">
+                        Ver Detalhes do Agendamento
+                    </button>
+</div>
+</div>
+</section>
+</main>
+<!-- Bottom Navigation Bar -->
+<nav class="fixed bottom-0 left-0 right-0 bg-white/95 dark:bg-slate-950/95 backdrop-blur-sm border-t border-slate-200 dark:border-slate-800 pb-safe">
+<div class="flex items-center justify-around h-16 max-w-lg mx-auto px-2">
+<a class="flex flex-col items-center justify-center flex-1 gap-1 text-slate-500 dark:text-slate-500" href="index.html">
+<span class="material-symbols-outlined text-2xl">home</span>
+<span class="text-[10px] font-bold">Início</span>
+</a>
+<a class="flex flex-col items-center justify-center flex-1 gap-1 text-slate-500 dark:text-slate-500" href="chat_com_mentor_mobile_.html">
+<span class="material-symbols-outlined text-2xl">groups</span>
+<span class="text-[10px] font-bold">Mentores</span>
+</a>
+<a class="flex flex-col items-center justify-center flex-1 gap-1 text-primary" href="meus_agendamentos_.html">
+<span class="material-symbols-outlined text-2xl fill-1" style="font-variation-settings: 'FILL' 1;">calendar_month</span>
+<span class="text-[10px] font-bold">Agendamentos</span>
+</a>
+<a class="flex flex-col items-center justify-center flex-1 gap-1 text-slate-500 dark:text-slate-500" href="perfil_e_configurações_.html">
+<span class="material-symbols-outlined text-2xl">person</span>
+<span class="text-[10px] font-bold">Perfil</span>
+</a>
+</div>
+</nav>
+</body></html>

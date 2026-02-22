@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+
+<html lang="pt-BR"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#17cf26",
+                        "background-light": "#f6f8f6",
+                        "background-dark": "#112112",
+                    },
+                    fontFamily: {
+                        "display": ["Manrope", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Manrope', sans-serif;
+        }
+        .custom-scrollbar::-webkit-scrollbar {
+            width: 4px;
+        }
+        .custom-scrollbar::-webkit-scrollbar-track {
+            background: transparent;
+        }
+        .custom-scrollbar::-webkit-scrollbar-thumb {
+            background: #17cf2633;
+            border-radius: 10px;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 min-h-screen flex flex-col">
+<!-- Header -->
+<header class="sticky top-0 z-20 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-md border-b border-primary/10 px-4 py-3 flex items-center justify-between">
+<div class="flex items-center gap-3">
+<a href="fila_de_evidências_detalhada_.html" class="flex size-10 items-center justify-center rounded-full hover:bg-primary/10 transition-colors text-primary">
+<span class="material-symbols-outlined">arrow_back</span>
+</a>
+<h1 class="text-lg font-bold tracking-tight">Validação de Evidências</h1>
+</div>
+<div class="flex items-center gap-2">
+<button class="relative p-2 rounded-lg hover:bg-primary/10 transition-colors">
+<span class="material-symbols-outlined text-slate-600 dark:text-slate-400">notifications</span>
+<span class="absolute top-2 right-2 size-2 bg-red-500 rounded-full border-2 border-background-light dark:border-background-dark"></span>
+</button>
+<div class="size-9 rounded-full bg-slate-200 dark:bg-slate-800 overflow-hidden border border-primary/20">
+<img class="w-full h-full object-cover" data-alt="Avatar do mentor especialista em ESG" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDccTxfi-9hdyg_h0VwZlE9WHTLlSOJ1vlpxXKXHNVsIRLEbjII_NJDAMK8dsTuuL7f938a5vpXQlaoWFuuUHJq4QIiufo97I4w3A7niutj04YqH-pLsT5hoIOAJJzN3d1pMuNPMngV_ucoEdOjrBBR6rsu07XAmXmuN4-RGuU4z5pMeZjH6dBhfUeA_8BVtvVfRZ1N0fs_7jfNYYUmzi9Zz_pivpic3cihBahF0LdYsqXjuEv9UeUakXVWSF3lXPPReNaMMMdiCKnc"/>
+</div>
+</div>
+</header>
+<main class="flex-1 overflow-y-auto custom-scrollbar pb-24">
+<!-- Business Context Card -->
+<section class="p-4">
+<div class="bg-white dark:bg-slate-900 rounded-xl p-4 shadow-sm border border-primary/5 flex items-center gap-4">
+<div class="size-16 rounded-lg bg-background-light dark:bg-slate-800 flex items-center justify-center overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="Logo da empresa Café Sustentável" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA9jU9tvb_f2pX7fgeYz23GTOga4mzJWeGVVAe9HzovuJdQ1mmxqFeQPnEygllKg1W4lJaoFg5kV4xFzpPHlaK2FQGmc2l98gWusbR-eo9Xf4EPOaFd8oVGmBQlUhscXISi4eK64yzISCpZGrgex-AMZ_RY6Kx3inm6LduGsNoxb84DaonOwbuDQo_gNfIVcrGsWlMN4JW39qR2B0bvIZn1YJ3zXHxdQKXnd2pO_sLIXiFbx7ujSw3xloGyLYKEv2jXJj7ZMsQ1CeZg"/>
+</div>
+<div class="flex-1">
+<span class="text-[10px] font-bold uppercase tracking-wider text-primary bg-primary/10 px-2 py-0.5 rounded">Consultoria Ativa</span>
+<h2 class="text-base font-bold mt-1">Café Sustentável Ltda.</h2>
+<p class="text-sm text-slate-500 dark:text-slate-400">Setor: Agronegócio &amp; Varejo</p>
+</div>
+<button class="p-2 rounded-lg bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-400">
+<span class="material-symbols-outlined">swap_horiz</span>
+</button>
+</div>
+</section>
+<!-- Progress Summary -->
+<section class="px-4 mb-6">
+<div class="bg-primary/5 dark:bg-primary/10 rounded-xl p-4 border border-primary/20">
+<div class="flex justify-between items-end mb-2">
+<div>
+<p class="text-xs font-medium text-primary/80 uppercase">Progresso da Auditoria</p>
+<p class="text-2xl font-bold">5<span class="text-slate-400 text-lg font-medium">/8</span></p>
+</div>
+<p class="text-sm font-semibold text-primary">62% Concluído</p>
+</div>
+<div class="w-full bg-slate-200 dark:bg-slate-700 h-2.5 rounded-full overflow-hidden">
+<div class="bg-primary h-full w-[62%] rounded-full"></div>
+</div>
+<p class="text-[11px] text-slate-500 dark:text-slate-400 mt-3 flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">info</span>
+                    Faltam 3 itens para finalizar esta etapa de certificação.
+                </p>
+</div>
+</section>
+<!-- Evidence Queue -->
+<section class="px-4">
+<h3 class="text-sm font-bold text-slate-500 dark:text-slate-400 uppercase tracking-widest mb-3 px-1">Fila de Evidências</h3>
+<div class="space-y-3">
+<!-- Item 1: Active/Expanded -->
+<div class="bg-white dark:bg-slate-900 rounded-xl border-2 border-primary overflow-hidden shadow-md">
+<div class="p-4 flex items-center justify-between bg-primary/5">
+<div class="flex items-center gap-3">
+<div class="size-10 rounded-lg bg-white dark:bg-slate-800 flex items-center justify-center text-red-500 shadow-sm">
+<span class="material-symbols-outlined">picture_as_pdf</span>
+</div>
+<div>
+<h4 class="text-sm font-bold">Código de Ética e Conduta</h4>
+<span class="inline-flex items-center px-2 py-0.5 rounded text-[10px] font-bold bg-amber-100 dark:bg-amber-900/30 text-amber-700 dark:text-amber-400 uppercase">
+                                    Aguardando Revisão
+                                </span>
+</div>
+</div>
+<span class="material-symbols-outlined text-slate-400">expand_less</span>
+</div>
+<div class="p-4 border-t border-primary/10">
+<div class="aspect-video bg-slate-100 dark:bg-slate-800 rounded-lg mb-4 flex items-center justify-center relative overflow-hidden group">
+<img class="w-full h-full object-cover opacity-80 group-hover:opacity-100 transition-opacity" data-alt="Prévia do documento PDF do Código de Ética" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDaWjklcEjMpktZ8vzGomg-s2Y-9TAY0Jy2BOk8fdlhDgZ2Vy5p3JtSOMS8AmCjsBJ8Te0z2OGlW7DBRFAxQBfSPUgHrDitZXRZcV8nYuTIgAAL00S3fAzfL74BgUS4D1Ee-l-I0ll-6wmWjTPlfHjIACAabVJHsM4dR_GqilzR4htOE2VkRtxxpp1ENn9zhACN30GsJLJWtt8nV4wTGCaEUtsSnaiZb4oOZ75VwFG6xqaJxNsmasQTTcHwyRSG2TnSn26P1gpe5PUe"/>
+<div class="absolute inset-0 flex items-center justify-center bg-black/20 opacity-0 group-hover:opacity-100 transition-opacity">
+<button class="bg-white text-slate-900 px-4 py-2 rounded-full font-bold text-sm flex items-center gap-2">
+<span class="material-symbols-outlined text-sm">visibility</span>
+                                    Visualizar Completo
+                                </button>
+</div>
+</div>
+<div class="space-y-4">
+<div>
+<label class="block text-xs font-bold text-slate-500 dark:text-slate-400 uppercase mb-2">Comentários do Mentor</label>
+<textarea class="w-full rounded-lg border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 text-sm focus:ring-primary focus:border-primary" placeholder="Adicione observações ou feedback para a empresa..." rows="3"></textarea>
+</div>
+<div class="grid grid-cols-2 gap-3">
+<a href="fila_de_evidências_detalhada_.html" class="flex items-center justify-center gap-2 py-3 rounded-lg border-2 border-slate-200 dark:border-slate-700 font-bold text-sm hover:bg-slate-50 dark:hover:bg-slate-800 transition-colors text-center">
+<span class="material-symbols-outlined text-amber-500">edit_note</span>
+                                    Solicitar Ajuste
+                                </a>
+<a href="fila_de_evidências_detalhada_.html" class="flex items-center justify-center gap-2 py-3 rounded-lg bg-primary text-white font-bold text-sm shadow-lg shadow-primary/20 active:scale-95 transition-all text-center">
+<span class="material-symbols-outlined">check_circle</span>
+                                    Aprovar
+                                </a>
+</div>
+</div>
+</div>
+</div>
+<!-- Item 2: Collapsed -->
+<div class="bg-white dark:bg-slate-900 rounded-xl border border-slate-200 dark:border-slate-800 p-4 flex items-center justify-between opacity-70">
+<div class="flex items-center gap-3">
+<div class="size-10 rounded-lg bg-slate-100 dark:bg-slate-800 flex items-center justify-center text-blue-500">
+<span class="material-symbols-outlined">image</span>
+</div>
+<div>
+<h4 class="text-sm font-bold">Fotos de Gestão de Resíduos</h4>
+<span class="inline-flex items-center px-2 py-0.5 rounded text-[10px] font-bold bg-amber-100 dark:bg-amber-900/30 text-amber-700 dark:text-amber-400 uppercase">
+                                Aguardando Revisão
+                            </span>
+</div>
+</div>
+<span class="material-symbols-outlined text-slate-400">expand_more</span>
+</div>
+<!-- Item 3: Collapsed -->
+<div class="bg-white dark:bg-slate-900 rounded-xl border border-slate-200 dark:border-slate-800 p-4 flex items-center justify-between opacity-70">
+<div class="flex items-center gap-3">
+<div class="size-10 rounded-lg bg-slate-100 dark:bg-slate-800 flex items-center justify-center text-red-500">
+<span class="material-symbols-outlined">picture_as_pdf</span>
+</div>
+<div>
+<h4 class="text-sm font-bold">Relatório de Emissões GEE</h4>
+<span class="inline-flex items-center px-2 py-0.5 rounded text-[10px] font-bold bg-amber-100 dark:bg-amber-900/30 text-amber-700 dark:text-amber-400 uppercase">
+                                Aguardando Revisão
+                            </span>
+</div>
+</div>
+<span class="material-symbols-outlined text-slate-400">expand_more</span>
+</div>
+<!-- Completed Item Example -->
+<div class="bg-slate-50 dark:bg-slate-900/50 rounded-xl border border-primary/10 p-4 flex items-center justify-between">
+<div class="flex items-center gap-3">
+<div class="size-10 rounded-lg bg-primary/10 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined">verified</span>
+</div>
+<div>
+<h4 class="text-sm font-bold line-through text-slate-400">Política de Diversidade</h4>
+<span class="inline-flex items-center px-2 py-0.5 rounded text-[10px] font-bold bg-primary/10 text-primary uppercase">
+                                Aprovado
+                            </span>
+</div>
+</div>
+<span class="material-symbols-outlined text-primary">check</span>
+</div>
+</div>
+</section>
+</main>
+<!-- Navigation Bar -->
+<nav class="fixed bottom-0 left-0 right-0 bg-white/90 dark:bg-slate-950/90 backdrop-blur-xl border-t border-slate-200 dark:border-slate-800 px-6 py-3 flex justify-between items-center z-30">
+<a class="flex flex-col items-center gap-1 text-slate-400" href="dashboard_do_consultor_eduimpacto_.html">
+<span class="material-symbols-outlined">home</span>
+<span class="text-[10px] font-bold uppercase tracking-tighter">Início</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-slate-400" href="gestão_de_clientes_pmes_.html">
+<span class="material-symbols-outlined">corporate_fare</span>
+<span class="text-[10px] font-bold uppercase tracking-tighter">Empresas</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-primary relative" href="fila_de_evidências_detalhada_.html">
+<div class="absolute -top-1 -right-1 size-2 bg-primary rounded-full ring-4 ring-white dark:ring-slate-950"></div>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1">pending_actions</span>
+<span class="text-[10px] font-bold uppercase tracking-tighter">Pendências</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-slate-400" href="dashboard_do_consultor_eduimpacto_.html">
+<span class="material-symbols-outlined">account_circle</span>
+<span class="text-[10px] font-bold uppercase tracking-tighter">Perfil</span>
+</a>
+</nav>
+</body></html>

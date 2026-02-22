@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+
+<html lang="pt-br"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Dashboard de Impacto - ESG</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#17cf26",
+                        "background-light": "#f6f8f6",
+                        "background-dark": "#112112",
+                    },
+                    fontFamily: {
+                        "display": ["Manrope", "sans-serif"]
+                    },
+                    borderRadius: { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" },
+                },
+            },
+        }
+    </script>
+<style>
+        body { font-family: 'Manrope', sans-serif; }
+        .gauge-conic {
+            background: conic-gradient(from 180deg at 50% 50%, #17cf26 0%, #17cf26 68%, #e2e8f0 68%, #e2e8f0 100%);
+        }
+        .spider-web {
+            clip-path: polygon(50% 0%, 100% 100%, 0% 100%);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 min-h-screen flex flex-col">
+<!-- Header -->
+<header class="sticky top-0 z-10 flex items-center bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-md p-4 justify-between border-b border-primary/10">
+<a href="index.html" class="text-slate-900 dark:text-slate-100 flex size-10 shrink-0 items-center justify-center rounded-full bg-primary/10">
+<span class="material-symbols-outlined">menu</span>
+</a>
+<h2 class="text-slate-900 dark:text-slate-100 text-lg font-bold leading-tight tracking-[-0.015em] flex-1 text-center font-display">Dashboard de Impacto</h2>
+<div class="flex w-10 items-center justify-end">
+<a href="notificações_e_alertas_.html" class="flex size-10 cursor-pointer items-center justify-center rounded-full bg-primary/10 text-slate-900 dark:text-slate-100 transition-colors hover:bg-primary/20">
+<span class="material-symbols-outlined">notifications</span>
+</a>
+</div>
+</header>
+<main class="flex-1 overflow-y-auto pb-24">
+<!-- Impact Score Gauge Section -->
+<section class="p-6 flex flex-col items-center">
+<div class="relative flex items-center justify-center w-56 h-56">
+<!-- Semi-circular Gauge Visual -->
+<div class="absolute inset-0 rounded-full gauge-conic opacity-20"></div>
+<div class="absolute inset-4 rounded-full bg-background-light dark:bg-background-dark flex flex-col items-center justify-center shadow-inner">
+<span class="text-5xl font-extrabold text-primary font-display">68</span>
+<span class="text-sm font-medium text-slate-500 dark:text-slate-400">de 100</span>
+</div>
+<!-- Progress Indicator Overlay -->
+<svg class="absolute inset-0 w-full h-full -rotate-90" viewbox="0 0 100 100">
+<circle class="text-slate-200 dark:text-slate-800" cx="50" cy="50" fill="none" r="46" stroke="currentColor" stroke-width="8"></circle>
+<circle class="text-primary" cx="50" cy="50" fill="none" r="46" stroke="currentColor" stroke-dasharray="289" stroke-dashoffset="92.48" stroke-linecap="round" stroke-width="8"></circle>
+</svg>
+</div>
+<div class="mt-4 text-center">
+<h3 class="text-xl font-bold font-display">Impact Score</h3>
+<p class="text-sm text-slate-500 dark:text-slate-400">Seu desempenho global está acima da média</p>
+</div>
+</section>
+<!-- Spider Chart / ESG Pillars -->
+<section class="px-4 py-4">
+<div class="bg-white dark:bg-slate-900/50 rounded-xl p-6 border border-primary/5 shadow-sm">
+<div class="flex justify-between items-center mb-6">
+<h4 class="font-bold text-lg font-display">Maturidade ESG</h4>
+<span class="text-xs font-semibold px-2 py-1 bg-primary/10 text-primary rounded-full uppercase tracking-wider">Pilares</span>
+</div>
+<div class="relative h-48 w-full flex items-center justify-center">
+<!-- Simple CSS Radar Chart Mockup -->
+<div class="absolute inset-0 flex items-center justify-center">
+<div class="w-full h-full border border-slate-200 dark:border-slate-800 rounded-full opacity-50"></div>
+<div class="absolute w-2/3 h-2/3 border border-slate-200 dark:border-slate-800 rounded-full opacity-50"></div>
+<div class="absolute w-1/3 h-1/3 border border-slate-200 dark:border-slate-800 rounded-full opacity-50"></div>
+</div>
+<!-- Axes -->
+<div class="absolute inset-0 flex items-center justify-center">
+<div class="w-px h-full bg-slate-200 dark:border-slate-800 rotate-0"></div>
+<div class="w-px h-full bg-slate-200 dark:border-slate-800 rotate-[120deg]"></div>
+<div class="w-px h-full bg-slate-200 dark:border-slate-800 rotate-[240deg]"></div>
+</div>
+<!-- Shape Representation -->
+<div class="absolute w-32 h-32 bg-primary/30 border-2 border-primary" style="clip-path: polygon(50% 10%, 90% 80%, 10% 85%);"></div>
+<!-- Labels -->
+<div class="absolute top-0 transform -translate-y-4 font-bold text-primary">E</div>
+<div class="absolute bottom-0 right-4 transform translate-y-2 font-bold text-primary">S</div>
+<div class="absolute bottom-0 left-4 transform translate-y-2 font-bold text-primary">G</div>
+</div>
+<div class="grid grid-cols-3 gap-2 mt-8">
+<div class="text-center">
+<p class="text-[10px] uppercase font-bold text-slate-400">Ambiental</p>
+<p class="text-lg font-bold text-primary">82%</p>
+</div>
+<div class="text-center">
+<p class="text-[10px] uppercase font-bold text-slate-400">Social</p>
+<p class="text-lg font-bold text-primary">54%</p>
+</div>
+<div class="text-center">
+<p class="text-[10px] uppercase font-bold text-slate-400">Governança</p>
+<p class="text-lg font-bold text-primary">68%</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Goal Timeline Section -->
+<section class="px-4 py-6">
+<div class="flex flex-col gap-4">
+<div class="flex justify-between items-end">
+<div>
+<h4 class="text-primary font-bold text-lg font-display">Nível Prata</h4>
+<p class="text-sm text-slate-500">Faltam apenas 3 ações para subir de nível</p>
+</div>
+<span class="text-xs font-bold bg-slate-200 dark:bg-slate-800 px-2 py-1 rounded">65% concluído</span>
+</div>
+<!-- Progress Bar -->
+<div class="w-full bg-slate-200 dark:bg-slate-800 rounded-full h-3 overflow-hidden">
+<div class="bg-primary h-full rounded-full" style="width: 65%"></div>
+</div>
+<!-- Next Steps List -->
+<div class="mt-4 flex flex-col gap-3">
+<h5 class="text-sm font-bold uppercase tracking-widest text-slate-400">Próximos Passos</h5>
+<a href="coleta_de_evidências_.html" class="flex items-center gap-4 bg-white dark:bg-slate-900/50 p-4 rounded-xl border border-primary/5 shadow-sm transition-all active:scale-95">
+<div class="size-6 rounded border-2 border-primary flex items-center justify-center shrink-0">
+<!-- Unchecked -->
+</div>
+<div class="flex-1">
+<p class="text-sm font-semibold leading-tight">Concluir Código de Ética</p>
+<p class="text-xs text-slate-400">Pilar: Governança</p>
+</div>
+<span class="material-symbols-outlined text-slate-300">chevron_right</span>
+</a>
+<a href="coleta_de_evidências_.html" class="flex items-center gap-4 bg-white dark:bg-slate-900/50 p-4 rounded-xl border border-primary/5 shadow-sm transition-all active:scale-95">
+<div class="size-6 rounded border-2 border-primary flex items-center justify-center shrink-0">
+</div>
+<div class="flex-1">
+<p class="text-sm font-semibold leading-tight">Destinação de Resíduos</p>
+<p class="text-xs text-slate-400">Pilar: Ambiental</p>
+</div>
+<span class="material-symbols-outlined text-slate-300">chevron_right</span>
+</a>
+<a href="coleta_de_evidências_.html" class="flex items-center gap-4 bg-white dark:bg-slate-900/50 p-4 rounded-xl border border-primary/5 shadow-sm transition-all active:scale-95">
+<div class="size-6 rounded border-2 border-primary flex items-center justify-center shrink-0">
+</div>
+<div class="flex-1">
+<p class="text-sm font-semibold leading-tight">Treinamento Inclusivo</p>
+<p class="text-xs text-slate-400">Pilar: Social</p>
+</div>
+<span class="material-symbols-outlined text-slate-300">chevron_right</span>
+</a>
+</div>
+</div>
+</section>
+</main>
+<!-- Bottom Navigation Bar -->
+<nav class="fixed bottom-0 left-0 right-0 z-20 bg-background-light dark:bg-background-dark border-t border-primary/10 px-4 pb-6 pt-2 shadow-lg">
+<div class="flex justify-between items-center max-w-md mx-auto">
+<a class="flex flex-col items-center gap-1 text-slate-400 hover:text-primary transition-colors" href="index.html">
+<span class="material-symbols-outlined">home</span>
+<span class="text-[10px] font-bold">Início</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-primary" href="termômetro_esg_.html">
+<div class="relative">
+<span class="material-symbols-outlined font-variation-fill">monitoring</span>
+<div class="absolute -top-1 -right-1 size-2 bg-primary rounded-full"></div>
+</div>
+<span class="text-[10px] font-bold">Dashboard</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-slate-400 hover:text-primary transition-colors" href="termômetro_esg_.html">
+<span class="material-symbols-outlined">description</span>
+<span class="text-[10px] font-bold">Relatórios</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-slate-400 hover:text-primary transition-colors" href="perfil_e_configurações_.html">
+<span class="material-symbols-outlined">person</span>
+<span class="text-[10px] font-bold">Perfil</span>
+</a>
+</div>
+</nav>
+</body></html>
